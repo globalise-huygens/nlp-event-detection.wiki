@@ -8,41 +8,103 @@ This Wiki page contains information on CEO/GLOBALISE events for annotators
 ## Replacing
 Definition: The subclass of IntentionalEvent where someone or something is replaced with someone or something else in a specific role or function
 
+Roles:  
+* A0 = The person that replaces
+* A1 = The person that is being replaced
+* ARGM-CIB = The person that A1 is being replaced with
+
 ## BeginningARelationship
 Definition: The subclass of IntentionalEvent where people or organizations start or form a relationship with each other
 
+Roles:  
+* A0-PARTN = The two parties who begin a relationship  
+OR 
+* A1 = The party that begins a relationship 
+* ARGM-COM = The party with which a relationship is begun
+
 ## EndingARelationship
-The subclass of IntentionalEvent were people or organizations end a relationship with each other
+The subclass of IntentionalEvent were people or organizations end a relationship with each other.
+
+Roles:  
+* A0-PARTN = The two parties who end a relationship  
+OR  
+* A1 = The party that ends a relationship 
+* ARGM-COM = The party with which a relationship is ended
 
 ## JoiningAnOrganization
 Definition: The subclass of IntentionalEvent where someone starts working as an employee for some organization.
 
+Roles:  
+* A0 = The person that joins an organization
+* A1 = The organization that is joined
+
 ## LeavingAnOrganization
 The subclass of IntentionalEvent where a person stops working as an employee for an organization.
+
+Roles:  
+* A0 = The person that leaves an organization
+* A1 = The organization that is being left
 
 ## Getting
 The subclass of ChangeOfPossession where a person gets or receives some item.
 
+Roles:  
+* A0 = The person or organization that gets something
+* A1 = The thing that the person or organization is getting
+
 ## Giving
 The subclass of ChangeOfPossession where a person gives something to someone else.
+
+Roles:  
+* A0 = The person or organization that gives 
+* A1 = The (animate) object that the person or organization is giving
+* ARGM-CIB = The person or organization that receives the (animate) object
 
 ## Buying
 Definition: The subclass of FinancialTransaction where some entity changes of ownership in exchange for money. Note that the buyer is not necessarily the new owner of the entity.
 
+Roles:  
+* A0 = The person or organization that is buying
+* A1 = The (animate) object that is being bought
+* ARGM-CIB = The person or organization from whom the (animate) object is being bought
+
 ## Selling
 The subclass of FinancialTransaction where some entity changes of ownership in exchange for money.
+
+Roles:  
+* A0 = The person or organization that is selling
+* A1 = The (animate) object that is being sold
+* ARGM-CIB = The person or organization to whom the (animate) object is being sold
 
 ## Riot
 The subclass of ViolentContest where some group of people engage in a violent disturbance of the public order.
 
+Roles:  
+* A0 = The groupd of people that engages in a violent disturbance of the public order
+
 ## ViolentContest
 The subclass of Contest where two parties interact in a hostile manner.
+
+* A0-PARTN = The two parties that are participating in the violent contest
+OR:  
+A1 = Party 1 in violent contest (agressor)
+ARGM-COM = Party 2 in violent contest
 
 ## War
 The subclass of ViolentContest where there is an armed conflict between different groups of people, two or more countries, etc.
 
+Roles:  
+* A0-PARTN = The two parties that are at war 
+OR  
+* A0 = Party 1 in war (agressor)
+* ARG-COM = Party 2, with whom party 1 is at war
+
 ## Attacking
 The subclass of SocialInteraction where someone or something is assaulted with the intention to cause some harm.
+
+Roles:  
+* A0 = The person/organization/group of people that attacks
+* A1 = The person/organization/group of people that is under attack
 
 ## Besieging
 The subclass of Attacking where some location is being surrounded and blocked by enemy troops with the aim to cause the surrender of the besieged.
