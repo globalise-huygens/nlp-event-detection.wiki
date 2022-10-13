@@ -109,20 +109,45 @@ Roles:
 ## Besieging
 The subclass of Attacking where some location is being surrounded and blocked by enemy troops with the aim to cause the surrender of the besieged.
 
+Roles:  
+* A0 = The organization or group of people that are besieging
+* A1 = The area or group of people that are being besieged
+
 ## IllegallyTakingSomeoneUnderControl
-The subclass of SocialInteraction where someone illegally takes control over some person or group of persons
+The subclass of SocialInteraction where someone illegally takes control over some person or group of persons.
+
+Roles:  
+* A0 = The person or organization taking someone under control
+* A1 = The person that is being taken under control
 
 ## Uprising
 The subclass of ViolentContest where humans rise against some authority.
 
+Roles:  
+* A0 = The humans that are rising against some authority
+* A1 = The authority against whom some group of people is rising 
+
 ## Mutiny
-The subclass of Uprising where a group of people rise against some authority, especially used for rebellion at ships or in armies
+The subclass of Uprising where a group of people rise against some authority, especially used for rebellion at ships or in armies.
+
+Roles:  
+* A0 = The humans that are rising against some authority, either on a ship or within an army
+* A1 = The authority (ship or army) against whom some group of people is rising
 
 ## Shooting
-The subclass of Translocation where some object is released from some weapon and is is fired through air with the intention to cause harm or damage
+The subclass of Translocation where some object is released from some weapon and is is fired through air with the intention to cause harm or damage.
+
+Roles:  
+* A0 = The person that is shooting
+* A1 = The person, object or geoup of people that is being shot
+* ARGM-CIB = The weapon used
 
 ## Invasion
 The subclass of Translocation where some country or location is unwelcomely intruded by some armed forces.
+
+Roles:  
+* A0 = The organization or group of people that is invading
+* A1 = The area, country or polity that is being invaded
 
 ## Leaving
 The subclass of Translocation where someone or something leaves a location.
@@ -133,26 +158,48 @@ The subclass of Translocation where someone or something arrives at a location.
 ## Dying
 The subclass of BiologicalEvent where someone is dying, ultimately resulting in death.
 
+Roles:  
+* A1 = The person or animal that is dying
+
 ## Destroying
 The subclass of InternalChange where something gets destroyed.
 
+Roles:  
+* A0 = The person, organization, object or event that is causing something to be destroyed
+* A1 = The object that is being destroyed
+
 ## Repairing
 The subclass of IntentionalEvent where some object is modified in such way that it works properly again or can be taken back into it’s intended function.
+
+Roles:  
+* A0 = The person or organization that is repairing
+* A1 = The object that is being repaired
 
 ## Damaging
 The subclass of InternalChange where something gets damaged.
 
-## Repairing
-The subclass of IntentionalEvent where some object is modified in such way that it works properly again or can be taken back into it’s intended function.
+Roles:  
+* A0 = The object or event that is causing damage
+* A1 = The object or organization that is being damaged
 
 ## IntentionalDamaging
 The subclass of IntentionalEvent where someone damages something.
 
+Roles:  
+* A0 = The person or organization that is causing damage
+* A1 = The object or organization that is being damaged
+
 ## Healing
 The subclass of BiologicalEvent where a human or animal heals after some injury or illness.
 
+* A1 = The person that is healing
+* (A0 = The person or medicine that is causing A1 to heal)
+
 ## FallingIll
 The subclass of BiologicalEvent where a human or animal falls ill or suffers an injury.
+
+* A1 = The person that is falling ill or suffers an injury
+* (A0 = The thing that is causing the illness)
 
 ## Increasing
 The subclass of InternalChange where some physical quantity or value is increased
