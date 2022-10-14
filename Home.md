@@ -152,8 +152,26 @@ Roles:
 ## Leaving
 The subclass of Translocation where someone or something leaves a location.
 
+Roles:  
+* A0 = The object, person or group of people that are leaving
+* ARGM-LOC = Where the leaving is taking place
+* ARGM-CIB = Cargo
+
 ## Arriving
 The subclass of Translocation where someone or something arrives at a location.
+
+Roles:  
+* A0 = The object, person or group of people that are arriving
+* ARGM-LOC = Where the arriving is taking place
+* ARGM-CIB = Cargo
+
+## Translocation
+
+(Roles:  
+A1 = The person or object undergoing the translocation
+ARGM-DIR = The direction in which A1 is going
+ARGM-GOL = The desired end of the translocation
+ARGM-CIB = Cargo)
 
 ## Dying
 The subclass of BiologicalEvent where someone is dying, ultimately resulting in death.
