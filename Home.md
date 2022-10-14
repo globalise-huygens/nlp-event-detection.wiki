@@ -319,8 +319,14 @@ A1 = The person or object that is having internal state -
 # Events without roles (umbrella events)
 
 ## ChangeOfPossession
+The subclass of IntentionalEvent where some entity changes possession. Note that this often but not necessarily implies a change of location of the entity.
 ## FinancialTransaction
+The subclass ofChangeOfPossession where some item changes of ownership in exchange for money.
 ## SocialInteraction
+The subclass of IntentionalEvent where people interact.
 ## Translocation
+The subclass of Intentional where physical objects or animate beings change from location.
 ## ScalarChange
+The subclass of InternalChange where something changes position on a scale.
 ## QuantityChange
+The subclass of InternalChange where some quantity is altered.
