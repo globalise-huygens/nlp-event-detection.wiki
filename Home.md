@@ -222,7 +222,7 @@ Roles:
 * A0-PARTN = The two parties that enter in a contractual agreement
 OR
 * A0 = Party 1 in the agreement (initiator)
-* ARGM-CIB = Party 2 in the agreement
+* ARGM-COM = Party 2 in the agreement
 
 ## BreakingContract
 Definition: The subclass of IntentionalEvent where a contract between two parties is broken by one or both of the parties involved.
@@ -231,7 +231,7 @@ Roles:
 * A0-PARTN = The two parties that end the contractual agreement
 OR
 * A0 = Party 1, who is breaking contract
-* ARGM-CIB = Party 2
+* ARGM-COM = Party 2
 
 # Static Events
 
