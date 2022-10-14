@@ -204,51 +204,123 @@ The subclass of BiologicalEvent where a human or animal falls ill or suffers an 
 ## Increasing
 The subclass of InternalChange where some physical quantity or value is increased
 
+Roles:  
+* A0 = The thing that causes A1 to increase
+* A1 = The thing or concept that is being increased
+
 ## Decreasing
 The subclass of QuantityChange where some physical quantity or value is decreased.
+
+Roles:  
+* A0 = The thing that causes A1 to decrease
+* A1 = The thing or concept that is being decreased
 
 # Static Events
 
 ## BeingLeader
 StaticEvent where someone is leader of some group of persons or organization
 
+Roles:  
+A1 = The person that is being a leader
+
 ## BeingInARelationship
 The subclass of StaticEvent where persons or organizations are in some relationship.
+
+Roles:  
+* A0-PARTN = The two parties that are in a relationship  
+OR  
+* A1 = party 1
+* ARGM-COM = party 2
 
 ## BeingEmployed
 Static event where someone is working in a position and is compensated for her work by some form of payment.
 
+Roles:  
+* A0 = The person or organization who is doing the employing
+* A1 = The person that is being employed
+
 ## HavingInPossession
 Static event where someone holds on to someone or something for a period of time
+
+Roles:  
+* A0 = The person or organization that has something or someone in possession
+* A1 = The person or object that is in possession of A0
 
 ## Occupation
 The subclass of StaticEvent where some group of people, e.g. military have control over some region, e.g. a country or a building.
 
+Roles:  
+* A0 = The organization that is occupying
+* A1 = The area or group of people that is being occupied
+
 ## BeingInConflict
 Static event where two people or groups of people are in conflict with each other
+
+Roles:  
+* A0-PARTN = The two parties that are in conflict
+OR 
+* A1 = party 1
+* ARGM-COM = party 2
 
 ## BeingAtAPlace
 Static event where some entity is at a location.
 
+Roles:  
+* A1 = The person or object that is at a place
+* ARGM-LOC = The place where A1 is at
+
 ## BeingDead
 The subclass of StaticEvent where some organism is dead.
+
+Roles:  
+* A1 = The person or animal that is dead
 
 ## BeingDestroyed
 The subclass of StaticEvent where something is in a destroyed state.
 
+Roles:  
+* A0 = The person, object or event that has destroyed something
+* A1 = The object that is destroyed
+
 ## Collaboration
 Static event where people work together for some period of time.
+
+Roles:  
+* A0-PARTN = The two parties that are collaborating 
+OR 
+* A0 = Party 1 in collaboration
+* A1 = Party 2 in collaboration
 
 ## HavingAMedicalCondition
 The subclass of StaticEvent where some human or animal suffers from a medical condition such as diseases, chronic diseases and disabilities.
 
+Roles:  
+A0 = The person that is suffering from a medical condition
+A1 = The medical condition that is being had
+
 ## BeingDamaged
 Static event where some entity is in a damaged state
+
+Roles:  
+A0 = The person, object or event that has caused the damage
+A1 = The object that is damaged
 
 ## HavingInternalState+
 Static event where someone or something (which can also be something intangible) is in a better state relatively to an earlier moment.
 
+Roles:  
+A1 = The person or object that is having internal state +
+
 ## HavingInternalState-
 Static event where someone or something (which can also be something intangible) is in a worse state relatively to an earlier moment
 
+A1 = The person or object that is having internal state -
 
+# Events without roles (umbrella events)
+
+## ChangeOfPossession
+## FinancialTransaction
+## SocialInteraction
+## Translocation
+## ScalarChange
+## QuantityChange
