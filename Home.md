@@ -251,6 +251,24 @@ OR
 * A0 = Party 1, who is breaking contract
 * ARGM-COM = Party 2
 
+## Transportation
+Definition: The subclass of Translocation where physical objects and animate beings together change from location and the physical object is not the means of translocation.
+
+Roles:  
+* A0 = who is transporting
+* A1 = what is being transported (cargo)
+* ARGM-CIB = with what is it being transported (ship)
+
+## Voyage
+Definition: The subclass of Translocation where a ship travels for a longer period of time.
+
+Roles:  
+* A0 = who/what is undertaking the voyage
+* ARGM-CIB = Cargo
+* Source = from where does the voyage start
+* Path = In which direction does the voyage go and/or the places the voyage passes by
+* Target = the desired endpoint of the voyage
+
 # Static Events
 
 ## BeingLeader
