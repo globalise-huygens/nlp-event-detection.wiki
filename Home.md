@@ -107,7 +107,7 @@ Roles:
 * ARGM-CIB = The person or organization to whom the (animate) object is being sold
 
 ## BeingInARelationship
-StaticEvent where persons or organizations are in some relationship.
+Property where persons or organizations are in some relationship.
 
 Roles:  
 * ? = The two parties that are in a relationship  
@@ -134,7 +134,7 @@ OR
 * ? = The party with which a relationship is ended
 
 ## BeingLeader
-StaticEvent where someone is leader of some group of persons or organization
+Property where someone is leader of some group of persons or organization
 
 Roles:  
 Patient = The person that is being a leader
@@ -287,7 +287,7 @@ Roles:
 * Patient = The area, country or polity that is being invaded
 
 ## Occupation
-StaticEvent where some group of people, e.g. military have control over some region, e.g. a country or a building.
+Property where some group of people, e.g. military have control over some region, e.g. a country or a building.
 
 Roles:  
 * Agent = The organization that is occupying
@@ -296,7 +296,7 @@ Roles:
 ##### [IllegallyTakingSomeoneUnderControl](https://github.com/globalise-huygens/nlp-event-detection/wiki#IllegallyTakingSomeoneUnderControl)
 
 ## BeingDead
-StaticEvent where some organism is dead.
+Property where some organism is dead.
 
 Roles:  
 * Patient = The person or animal that is dead
@@ -308,7 +308,7 @@ Roles:
 * Patient = The person or animal that is dying
 
 ## BeingDestroyed
-StaticEvent where something is in a destroyed state.
+Property where something is in a destroyed state.
 
 Roles:  
 * Agent = The person, object or event that has destroyed something
@@ -322,7 +322,7 @@ Roles:
 * Patient = The object that is being destroyed
 
 ## HavingAMedicalCondition
-StaticEvent where some human or animal suffers from a medical condition such as diseases, chronic diseases and disabilities.
+Property where some human or animal suffers from a medical condition such as diseases, chronic diseases and disabilities.
 
 Roles:  
 Patient = The person that is suffering from a medical condition
