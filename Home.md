@@ -6,15 +6,14 @@ This Wiki page contains information on CEO/GLOBALISE events for annotators.
 Each time a property is defined with its most important roles, after which the changes that influence the property are defined with their most important roles. 
 
 ## BeingAtAPlace
-Static event where some entity is at a location.
+Property where some entity is at a location.
 
 Roles:  
 * Patient = The person or object that is at a place
 * Location = The place where Patient is at
 
-### Dynamic events influencing [BeingAtAPlace](https://github.com/globalise-huygens/nlp-event-detection/wiki#BeingAtAPlace) 
-
 #### Translocation
+The subclass of [IntentionalEvent](https://github.com/globalise-huygens/nlp-event-detection/wiki#IntentionalEvent) where physical objects or animate beings change from location."
 
 Roles:  
 * Patient = The person or object undergoing the translocation
@@ -40,7 +39,7 @@ Roles:
 * ARGM-CIB = Cargo
 
 #### Voyage
-Definition: The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where a ship travels for a longer period of time.
+The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where a ship travels for a longer period of time.
 
 Roles:  
 * Patient = who/what is undergoing the voyage
@@ -50,7 +49,7 @@ Roles:
 * ARGM-CIB = Cargo
 
 #### Transportation
-Definition: The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where physical objects and animate beings together change from location and the physical object is not the means of translocation.
+The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where physical objects and animate beings together change from location and the physical object is not the means of translocation.
 
 Roles:  
 * Patient = Who or what is being transported (cargo)
@@ -58,13 +57,11 @@ Roles:
 * ARGM-CIB = ith what is it being transported (ship)
 
 ## HavingInPossession
-Static event where someone holds on to someone or something for a period of time.
+Property where someone holds on to someone or something for a period of time.
 
 Roles:  
 * Agent = The person or organization that has something or someone in possession
 * Patient = The person or object that is in possession of Agent
-
-### Dynamic events influencing [HavingInPossession](https://github.com/globalise-huygens/nlp-event-detection/wiki#HavingInPossession)
 
 #### ChangeOfPossession
 The subclass of IntentionalEvent where some entity changes possession. Note that this often but not necessarily implies a change of location of the entity.
@@ -94,7 +91,7 @@ Roles:
 * Patient: The entity that changes of ownership
 
 #### Buying
-Definition: The subclass of [FinancialTransaction](https://github.com/globalise-huygens/nlp-event-detection/wiki#FinancialTransaction) where some entity changes of ownership in exchange for money. Note that the buyer is not necessarily the new owner of the entity.
+The subclass of [FinancialTransaction](https://github.com/globalise-huygens/nlp-event-detection/wiki#FinancialTransaction) where some entity changes of ownership in exchange for money. Note that the buyer is not necessarily the new owner of the entity.
 
 Roles:  
 * Agent = The person or organization that is buying
@@ -118,10 +115,8 @@ OR
 * ? = party 1
 * ? = party 2
 
-### Dynamic events influencing [BeingInARelationship](https://github.com/globalise-huygens/nlp-event-detection/wiki#BeingInARelationship)
-
 #### BeginningARelationship
-Definition: The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where people or organizations start or form a relationship with each other
+The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where people or organizations start or form a relationship with each other
 
 Roles:  
 * ? = The two parties who begin a relationship  
@@ -144,9 +139,8 @@ StaticEvent where someone is leader of some group of persons or organization
 Roles:  
 Patient = The person that is being a leader
 
-### Dynamic event influencing [BeingLeader](https://github.com/globalise-huygens/nlp-event-detection/wiki#BeingLeader)
 #### Replacing
-Definition: The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where someone or something is replaced with someone or something else in a specific role or function.
+The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where someone or something is replaced with someone or something else in a specific role or function.
 
 Roles:  
 * Patient = The person that is being replaced
@@ -154,17 +148,16 @@ Roles:
 * ARGM-CIB = The person that Patient is being replaced with
 
 ## BeingEmployed
-Static event where someone is working in a position and is compensated for her work by some form of payment.
+Property where someone is working in a position and is compensated for her work by some form of payment.
 
 Roles:  
 * Agent = The person or organization who is doing the employing
 * Patient = The person that is being employed
 
-### Dynamic events influencing [BeingEmployed](https://github.com/globalise-huygens/nlp-event-detection/wiki#BeingEmployed)
 #### [Replacing](https://github.com/globalise-huygens/nlp-event-detection/wiki#Replacing)
 
 #### JoiningAnOrganization
-Definition: The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where someone starts working as an employee for some organization.
+The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where someone starts working as an employee for some organization.
 
 Roles:  
 * Agent = The person that joins an organization
@@ -178,7 +171,7 @@ Roles:
 * Patient = The organization that is being left
 
 ## Collaboration
-Static event where people work together for some period of time.
+Property where people work together for some period of time.
 
 Roles:  
 * ? = The two parties that are collaborating 
@@ -186,9 +179,8 @@ OR
 * ? = Party 1 in collaboration
 * ? = Party 2 in collaboration
 
-### Dynamic events influencing [Collaboration](https://github.com/globalise-huygens/nlp-event-detection/wiki#Collaboration)
 #### BeginningContractualAgreement
-Definition: The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where two parties enter in an agreement described in a contract.
+The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where two parties enter in an agreement described in a contract.
 
 Roles:  
 * ? = The two parties that enter in a contractual agreement
@@ -197,7 +189,7 @@ OR
 * ? = Party 2 in the agreement
 
 #### BreakingContract
-Definition: The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where a contract between two parties is broken by one or both of the parties involved.
+The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where a contract between two parties is broken by one or both of the parties involved.
 
 Roles:  
 * ? = The two parties that end the contractual agreement
@@ -206,7 +198,7 @@ OR
 * ? = Party 2
 
 ## BeingInConflict
-Static event where two people or groups of people are in conflict with each other
+Property where two people or groups of people are in conflict with each other
 
 Roles:  
 * ? = The two parties that are in conflict
@@ -214,7 +206,6 @@ OR
 * ? = party 1
 * ? = party 2
 
-### Dynamic events influencing [BeingInConflict](https://github.com/globalise-huygens/nlp-event-detection/wiki#BeingInConflict)
 #### ViolentContest
 The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where two parties interact in a hostile manner.
 
@@ -302,7 +293,6 @@ Roles:
 * Agent = The organization that is occupying
 * Patient = The area or group of people that is being occupied
 
-### Dynamic event influencing [Occupation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Occupation)
 ##### [IllegallyTakingSomeoneUnderControl](https://github.com/globalise-huygens/nlp-event-detection/wiki#IllegallyTakingSomeoneUnderControl)
 
 ## BeingDead
@@ -311,7 +301,6 @@ StaticEvent where some organism is dead.
 Roles:  
 * Patient = The person or animal that is dead
 
-### Dynamic event influencing [BeingDead](https://github.com/globalise-huygens/nlp-event-detection/wiki#BeingDead)
 #### Dying
 The subclass of [BiologicalEvent](https://github.com/globalise-huygens/nlp-event-detection/wiki#BiologicalEvent) where someone is dying, ultimately resulting in death.
 
@@ -325,7 +314,6 @@ Roles:
 * Agent = The person, object or event that has destroyed something
 * Patient = The object that is destroyed
 
-### Dynamic event influencing [BeingDestroyed](https://github.com/globalise-huygens/nlp-event-detection/wiki#BeingDestroyed)
 #### Destroying
 The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#InternalChange) where something gets destroyed.
 
@@ -340,8 +328,6 @@ Roles:
 Patient = The person that is suffering from a medical condition
 Agent = The medical condition that is being had
 
-### Dynamic events influencing [HavingAMedicalCondition](https://github.com/globalise-huygens/nlp-event-detection/wiki#HavingAMedicalCondition)
-
 #### Healing
 The subclass of [BiologicalEvent](https://github.com/globalise-huygens/nlp-event-detection/wiki#BiologicalEvent) where a human or animal heals after some injury or illness.
 
@@ -355,13 +341,11 @@ The subclass of [BiologicalEvent](https://github.com/globalise-huygens/nlp-event
 * Agent = The thing that is causing the illness/injury
 
 ## BeingDamaged
-Static event where some entity is in a damaged state
+Property where some entity is in a damaged state
 
 Roles:  
 Agent = The person, object or event that has caused the damage
 Patient = The object that is damaged
-
-### Dynamic events influencing [BeingDamaged](https://github.com/globalise-huygens/nlp-event-detection/wiki#BeingDamaged)
 
 #### Repairing
 The subclass of IntentionalEvent where some object is modified in such way that it works properly again or can be taken back into it’s intended function.
@@ -385,12 +369,10 @@ Roles:
 * Patient = The object or organization that is being damaged
 
 ## HavingInternalState+
-Static event where someone or something (which can also be something intangible) is in a better state relatively to an earlier moment.
+Property where someone or something (which can also be something intangible) is in a better state relatively to an earlier moment.
 
 Roles:  
 Patient = The person or object that is having internal state +
-
-### Dynamic events influencing [HavingInternalState+](https://github.com/globalise-huygens/nlp-event-detection/wiki#HavingInternalState+)
 
 #### Increasing
 The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#InternalChange) where some physical quantity or value is increased
@@ -404,11 +386,10 @@ Roles:
 #### [Healing](https://github.com/globalise-huygens/nlp-event-detection/wiki#Healing)
 
 ## HavingInternalState-
-Static event where someone or something (which can also be something intangible) is in a worse state relatively to an earlier moment
+Property where someone or something (which can also be something intangible) is in a worse state relatively to an earlier moment
 
 Patient = The person or object that is having internal state -
 
-### Dynamic events influencing [HavingInternalState-](https://github.com/globalise-huygens/nlp-event-detection/wiki#HavingInternalState-)
 #### Decreasing
 The subclass of [QuantityChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#QuantityChange) where some physical quantity or value is decreased.
 
