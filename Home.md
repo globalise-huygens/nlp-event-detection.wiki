@@ -379,7 +379,7 @@ The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-
 
 Roles:  
 * Patient = The thing or concept that is being increased
-* A1 = The thing that causes Patient to increase
+* Agent = The thing that causes Patient to increase
 
 #### [Repairing](https://github.com/globalise-huygens/nlp-event-detection/wiki#Repairing)
 
