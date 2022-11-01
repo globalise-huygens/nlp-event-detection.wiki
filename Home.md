@@ -410,4 +410,10 @@ The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-
 #### ViolentTranslocation
 A subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation).
 ##### StartOrEndJourney
-The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where some quantity is altered.
+A subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation).
+##### QuantityChange
+The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#InternalChange) where some quantity is altered.
+#### SocialStatusChange
+A subclass of [IntentionalEvent](https://github.com/globalise-huygens/nlp-event-detection/wiki#IntentionalEvent).
+##### RelationshipChange
+A subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where some quantity is altered.
