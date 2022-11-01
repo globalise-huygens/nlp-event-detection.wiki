@@ -50,6 +50,7 @@ Roles:
 * Target = the planned endpoint of the voyage
 * Cargo = Cargo
 * Instrument = Vehicle (boat)
+* Agent = Commissioning authority
 
 #### Transportation
 The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where physical objects and animate beings together change from location and the physical object is not the means of translocation.
