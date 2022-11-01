@@ -131,7 +131,7 @@ The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-ev
 Roles:  
 * AgentPatient = The person(s) or organization(s) ending a relationship
 
-#### AlteringAARelationship
+#### AlteringARelationship
 The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where the status or nature of a relationship is altered.
 
 Roles:  
