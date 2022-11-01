@@ -18,25 +18,28 @@ The subclass of [IntentionalEvent](https://github.com/globalise-huygens/nlp-even
 Roles:  
 * Patient = The person or object undergoing the translocation
 * Source = From where is Patient being translocated
-* Path = The direction in which Patient is going
-* Target = The desired end of the translocation
-* ARGM-CIB = Cargo
+* Target = The planned end of the translocation
+* Cargo = Cargo
+* Instrument = Vehicle (boat)
+* Agent = Commissioning authority
 
 #### Leaving
 The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where someone or something leaves a location.
 
 Roles:  
-* Patient = The object, person or group of people that are leaving
+* Agent = The object, person or group of people that are leaving
 * Location = Where the leaving is taking place
-* ARGM-CIB = Cargo
+* Cargo = Cargo
+* Instrument = Vehicle (boat)
 
 #### Arriving
 The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where someone or something arrives at a location.
 
 Roles:  
-* Patient = The object, person or group of people that are arriving
+* Agent = The object, person or group of people that are arriving
 * Location = Where the arriving is taking place
-* ARGM-CIB = Cargo
+* Cargo = Cargo
+* Instrument = Vehicle (boat)
 
 #### Voyage
 The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where a ship travels for a longer period of time.
@@ -44,9 +47,9 @@ The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-d
 Roles:  
 * Patient = who/what is undergoing the voyage
 * Source = from where does the voyage start
-* Path = In which direction does the voyage go and/or the places the voyage passes by
-* Target = the desired endpoint of the voyage
-* ARGM-CIB = Cargo
+* Target = the planned endpoint of the voyage
+* Cargo = Cargo
+* Instrument = Vehicle (boat)
 
 #### Transportation
 The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where physical objects and animate beings together change from location and the physical object is not the means of translocation.
@@ -54,7 +57,9 @@ The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-d
 Roles:  
 * Patient = Who or what is being transported (cargo)
 * Agent = Who is transporting
-* ARGM-CIB = ith what is it being transported (ship)
+* Source = From where is Patient being transported
+* Target = Where is Patient being transported to?
+* Instrument = ith what is it being transported (ship)
 
 ## HavingInPossession
 Property where someone holds on to someone or something for a period of time.
@@ -68,6 +73,7 @@ The subclass of IntentionalEvent where some entity changes possession. Note that
 
 Roles:  
 * Patient: The person or thing that is changing possession
+* Agent: Possessor
 
 #### Getting
 The subclass of [ChangeOfPossession](https://github.com/globalise-huygens/nlp-event-detection/wiki#ChangeOfPossession) where a person gets or receives some item.
@@ -82,7 +88,7 @@ The subclass of [ChangeOfPossession](https://github.com/globalise-huygens/nlp-ev
 Roles:  
 * Agent = The person or organization that gives 
 * Patient = The (animate) object that the person or organization is giving
-* ARGM-CIB = The person or organization that receives the (animate) object
+* Benefactive = The person or organization that receives the (animate) object
 
 #### FinancialTransaction
 The subclass of [ChangeOfPossession](https://github.com/globalise-huygens/nlp-event-detection/wiki#ChangeOfPossession) where some item changes of ownership in exchange for money or other goods.
@@ -96,7 +102,7 @@ The subclass of [FinancialTransaction](https://github.com/globalise-huygens/nlp-
 Roles:  
 * Agent = The person or organization that is buying
 * Patient = The (animate) object that is being bought
-* ARGM-CIB = The person or organization from whom the (animate) object is being bought
+* Benefactive = The person or organization from whom the (animate) object is being bought
 
 #### Selling
 The subclass of [FinancialTransaction](https://github.com/globalise-huygens/nlp-event-detection/wiki#FinancialTransaction) where some entity changes of ownership in exchange for money.
@@ -104,34 +110,25 @@ The subclass of [FinancialTransaction](https://github.com/globalise-huygens/nlp-
 Roles:  
 * Agent = The person or organization that is selling
 * Patient = The (animate) object that is being sold
-* ARGM-CIB = The person or organization to whom the (animate) object is being sold
+* Benefactive = The person or organization to whom the (animate) object is being sold
 
 ## BeingInARelationship
 Property where persons or organizations are in some relationship.
 
 Roles:  
-* ? = The two parties that are in a relationship  
-OR  
-* ? = party 1
-* ? = party 2
+* Patient = the person(s) or organization(s) in a relationship 
 
 #### BeginningARelationship
 The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where people or organizations start or form a relationship with each other
 
 Roles:  
-* ? = The two parties who begin a relationship  
-OR 
-* ? = The party that begins a relationship 
-* ? = The party with which a relationship is begun
+* AgentPatient = The person(s) or organization(s) beginning a relationship
 
 #### EndingARelationship
 The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) were people or organizations end a relationship with each other.
 
 Roles:  
-* ? = The two parties who end a relationship  
-OR  
-* ? = The party that ends a relationship 
-* ? = The party with which a relationship is ended
+* AgentPatient = The person(s) or organization(s) ending a relationship
 
 ## BeingLeader
 Property where someone is leader of some group of persons or organization
@@ -145,7 +142,7 @@ The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-ev
 Roles:  
 * Patient = The person that is being replaced
 * Agent = The person that replaces 
-* ARGM-CIB = The person that Patient is being replaced with
+* Benefactive = The person that Patient is being replaced with
 
 ## BeingEmployed
 Property where someone is working in a position and is compensated for her work by some form of payment.
@@ -174,60 +171,42 @@ Roles:
 Property where people work together for some period of time.
 
 Roles:  
-* ? = The two parties that are collaborating 
-OR 
-* ? = Party 1 in collaboration
-* ? = Party 2 in collaboration
+* Patient = the person(s) or organization(s) that are collaborating
 
 #### BeginningContractualAgreement
 The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where two parties enter in an agreement described in a contract.
 
 Roles:  
-* ? = The two parties that enter in a contractual agreement
-OR
-* ? = Party 1 in the agreement (initiator)
-* ? = Party 2 in the agreement
+* AgentPatient = The person(s) or organization(s) beginning a contractual agreement
 
 #### BreakingContract
 The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where a contract between two parties is broken by one or both of the parties involved.
 
 Roles:  
-* ? = The two parties that end the contractual agreement
-OR
-* ? = Party 1, who is breaking contract
-* ? = Party 2
+* Agent = The person or organization breaking a contract
 
 ## BeingInConflict
 Property where two people or groups of people are in conflict with each other
 
 Roles:  
-* ? = The two parties that are in conflict
-OR 
-* ? = party 1
-* ? = party 2
+* Patient = The person(s) or organization(s) participating in the conflict
 
 #### ViolentContest
 The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where two parties interact in a hostile manner.
 
-* ? = The two parties that are participating in the violent contest
-OR:  
-* Agent = Party 1 in violent contest (agressor)
-* ? = Party 2 in violent contest
+* AgentPatient =The person(s) or organization(s) participating in the violent contest
 
 #### Riot
 The subclass of [ViolentContest](https://github.com/globalise-huygens/nlp-event-detection/wiki#ViolentContest) where some group of people engage in a violent disturbance of the public order.
 
 Roles:  
-* ? = The group of people that engages in a violent disturbance of the public order
+* Agent = The group of people that engages in a violent disturbance of the public order
 
 #### War
 The subclass of [ViolentContest](https://github.com/globalise-huygens/nlp-event-detection/wiki#ViolentContest) where there is an armed conflict between different groups of people, two or more countries, etc.
 
 Roles:  
-* ? = The two parties that are at war 
-OR  
-* Agent = Party 1 in war (agressor)
-* ? = Party 2, with whom party 1 is at war
+* AgentPatient = The group(s) of people or organization(s) participating in the war
 
 #### Uprising
 The subclass of [ViolentContest](https://github.com/globalise-huygens/nlp-event-detection/wiki#ViolentContest) where humans rise against some authority.
@@ -277,7 +256,7 @@ The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-d
 Roles:  
 * Agent = The person that is shooting
 * Patient = The person, object or geoup of people that is being shot
-* ARGM-CIB = The weapon used
+* Instrument = The weapon used
 
 #### Invasion
 The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where some country or location is unwelcomely intruded by some armed forces.
@@ -306,6 +285,7 @@ The subclass of [BiologicalEvent](https://github.com/globalise-huygens/nlp-event
 
 Roles:  
 * Patient = The person or animal that is dying
+* Agent = Cause of death
 
 ## BeingDestroyed
 Property where something is in a destroyed state.
