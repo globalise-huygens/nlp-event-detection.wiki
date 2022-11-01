@@ -407,3 +407,7 @@ The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-
 The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#InternalChange) where something changes position on a scale.
 ##### QuantityChange
 The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#InternalChange) where some quantity is altered.
+#### ViolentTranslocation
+A subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation).
+##### StartOrEndJourney
+The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where some quantity is altered.
