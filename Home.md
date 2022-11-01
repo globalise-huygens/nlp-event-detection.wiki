@@ -186,11 +186,11 @@ The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-ev
 Roles:  
 * AgentPatient = The person(s) or organization(s) beginning a contractual agreement
 
-#### BreakingContract
-The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where a contract between two parties is broken by one or both of the parties involved.
+#### EndingContractualAgreement
+The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where a contract between two parties is broken by one or both of the parties involved, either by illegally breaking the contract or ending it together.
 
 Roles:  
-* Agent = The person or organization breaking a contract
+* AgentPatient = The person(s) or organization(s) ending a contract
 
 ## BeingInConflict
 Property where two people or groups of people are in conflict with each other
