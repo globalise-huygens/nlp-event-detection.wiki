@@ -126,10 +126,16 @@ Roles:
 * AgentPatient = The person(s) or organization(s) beginning a relationship
 
 #### EndingARelationship
-The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) were people or organizations end a relationship with each other.
+The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where people or organizations end a relationship with each other.
 
 Roles:  
 * AgentPatient = The person(s) or organization(s) ending a relationship
+
+#### AlteringAARelationship
+The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where the status or nature of a relationship is altered.
+
+Roles:  
+* AgentPatient = The person(s) or organization(s) altering a relationship
 
 ## BeingLeader
 Property where someone is leader of some group of persons or organization
