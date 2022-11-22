@@ -19,7 +19,6 @@ Roles:
 * Patient = The person or object undergoing the translocation
 * Source = From where is Patient being translocated
 * Target = The planned end of the translocation
-* Cargo = Cargo
 * Instrument = Vehicle (boat)
 * Agent = Commissioning authority
 
