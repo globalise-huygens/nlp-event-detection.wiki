@@ -259,6 +259,13 @@ Roles:
 * Agent = The person or organization taking someone under control
 * Patient = The person that is being taken under control
 
+#### ViolentTranslocation
+A subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation).
+
+Roles
+* Agent = The person causing the violent translocation (e.g., shooter; invader)
+* Patient = The person, group of people or entity undergoing the violence (e.g., the person being shot)
+
 #### Shooting
 The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where some object is released from some weapon and is is fired through air with the intention to cause harm or damage.
 
@@ -417,6 +424,9 @@ Roles:
 ##### RelationshipChange
 A subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where some quantity is altered.
 
+Roles:
+* AgentPatient = The person(s) causing and/or undergoing the relationship change
+
 ### InternalChange
 DynamicEvent where some internal quality of an item changes.
 
@@ -445,10 +455,4 @@ Roles:
 * Patient = The person or entity undergoing the quantity change
 * Agent = The person or entity causing the quantity change
 
-#### ViolentTranslocation
-A subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation).
-
-Roles
-* Agent = The person causing the violent translocation (e.g., shooter; invader)
-* Patient = The person, group of people or entity undergoing the violence (e.g., the person being shot)
 
