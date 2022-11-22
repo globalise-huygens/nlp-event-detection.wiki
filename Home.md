@@ -288,7 +288,7 @@ Roles:
 * Agent = The organization that is occupying
 * Patient = The area or group of people that is being occupied
 
-##### [TakingSomeoneUnderControl](https://github.com/globalise-huygens/nlp-event-detection/wiki#TakingSomeoneUnderControl)
+#### [TakingSomeoneUnderControl](https://github.com/globalise-huygens/nlp-event-detection/wiki#TakingSomeoneUnderControl)
 
 ## BeingDead
 Property where some organism is dead.
