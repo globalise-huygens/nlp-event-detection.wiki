@@ -245,6 +245,7 @@ The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-eve
 Roles:  
 * Agent = The person/organization/group of people that attacks
 * Patient = The person/organization/group of people that is under attack
+* Instrument = Any weapon(s) being used to attack
 
 #### Besieging
 The subclass of [Attacking](https://github.com/globalise-huygens/nlp-event-detection/wiki#Attacking) where some location is being surrounded and blocked by enemy troops with the aim to cause the surrender of the besieged.
