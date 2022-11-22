@@ -97,7 +97,8 @@ Roles:
 The subclass of [ChangeOfPossession](https://github.com/globalise-huygens/nlp-event-detection/wiki#ChangeOfPossession) where some item changes of ownership in exchange for money or other goods.
 
 Roles:  
-* Patient: The entity that changes of ownership
+* Agent: The people causing the financial transaction
+* Patient: The entity that changes ownership
 
 #### Buying
 The subclass of [FinancialTransaction](https://github.com/globalise-huygens/nlp-event-detection/wiki#FinancialTransaction) where some entity changes of ownership in exchange for money. Note that the buyer is not necessarily the new owner of the entity.
