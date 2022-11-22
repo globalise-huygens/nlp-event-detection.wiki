@@ -31,6 +31,7 @@ Roles:
 * Location = Where the leaving is taking place
 * Cargo = Cargo
 * Instrument = Vehicle (boat)
+* Target = Where the Agent is planning to go
 
 #### Arriving
 The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where someone or something arrives at a location.
@@ -40,6 +41,7 @@ Roles:
 * Location = Where the arriving is taking place
 * Cargo = Cargo
 * Instrument = Vehicle (boat)
+* Source = Where the Agent has come from
 
 #### Voyage
 The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where a ship travels for a longer period of time.
@@ -250,8 +252,8 @@ Roles:
 * Agent = The organization or group of people that are besieging
 * Patient = The area or group of people that are being besieged
 
-#### IllegallyTakingSomeoneUnderControl
-The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where someone illegally takes control over some person or group of persons.
+#### TakingSomeoneUnderControl
+The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where someone takes control over some person or group of persons.
 
 Roles:  
 * Agent = The person or organization taking someone under control
@@ -262,7 +264,7 @@ The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-d
 
 Roles:  
 * Agent = The person that is shooting
-* Patient = The person, object or geoup of people that is being shot
+* Patient = The person, object or group of people that is being shot
 * Instrument = The weapon used
 
 #### Invasion
@@ -279,7 +281,7 @@ Roles:
 * Agent = The organization that is occupying
 * Patient = The area or group of people that is being occupied
 
-##### [IllegallyTakingSomeoneUnderControl](https://github.com/globalise-huygens/nlp-event-detection/wiki#IllegallyTakingSomeoneUnderControl)
+##### [TakingSomeoneUnderControl](https://github.com/globalise-huygens/nlp-event-detection/wiki#TakingSomeoneUnderControl)
 
 ## BeingDead
 Property where some organism is dead.
@@ -384,36 +386,69 @@ Roles:
 * Patient = The thing or concept that is being decreased
 * Agent = The thing that causes Patient to decrease
 
-#### Damaging
+#### [Damaging](https://github.com/globalise-huygens/nlp-event-detection/wiki#Damaging)
 
-#### IntentionalDamaging
+#### [IntentionalDamaging](https://github.com/globalise-huygens/nlp-event-detection/wiki#IntentionalDamaging)
 
-#### FallingIll
+#### [FallingIll](https://github.com/globalise-huygens/nlp-event-detection/wiki#FallingIll)
 
 ## Umbrella events
 
 ### IntentionalEvent
 DynamicEvent where some event is carried out by some cognitive agent. 
-and with some specific purpose.
+
+Roles:  
+* Patient = The person or entity undergoing the event
+* Agent = The cognitive agent carrying out or causing the event
+
 #### SocialInteraction
 The subclass of [IntentionalEvent](https://github.com/globalise-huygens/nlp-event-detection/wiki#IntentionalEvent)  where people interact.
+
+Roles:  
+* AgentPatient = The person(s) entering in and undergoing some type of social interaction
+
 #### SocialStatusChange
 The subclass of [IntentionalEvent](https://github.com/globalise-huygens/nlp-event-detection/wiki#IntentionalEvent) where the social status of a person or organization is altered in some way.
-### InternalChange
-DynamicEvent where some internal quality of an item changes.
-#### BiologicalEvent
-The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#IntentionalEvent) where some event happens within an organism.
-#### ScalarChange
-The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#InternalChange) where something changes position on a scale.
-##### QuantityChange
-The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#InternalChange) where some quantity is altered.
-#### ViolentTranslocation
-A subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation).
-##### StartOrEndJourney
-A subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation).
-##### QuantityChange
-The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#InternalChange) where some quantity is altered.
-#### SocialStatusChange
-A subclass of [IntentionalEvent](https://github.com/globalise-huygens/nlp-event-detection/wiki#IntentionalEvent).
+
+Roles:
+* Agent = The person(s) causing the social status change
+* Patient = The person(s) undergoing the social status change (i.e., whose status is changed)
+
 ##### RelationshipChange
 A subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where some quantity is altered.
+
+### InternalChange
+DynamicEvent where some internal quality of an item changes.
+
+Roles:
+* Patient = The person or entity undergoing internal change
+* Agent = The person or entity causing internal change
+
+#### BiologicalEvent
+The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#IntentionalEvent) where some event happens within an organism.
+
+Roles:
+* Patient = The person or entity undergoing the biological event
+* Agent = The person or entity causing the biological event
+
+#### ScalarChange
+The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#InternalChange) where something changes position on a scale.
+
+Roles:
+* Patient = The person or entity undergoing the scalar change
+* Agent = The person or entity causing the scalar change
+
+##### QuantityChange
+The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#InternalChange) where some quantity is altered.
+
+Roles:
+* Patient = The person or entity undergoing the quantity change
+* Agent = The person or entity causing the quantity change
+
+#### ViolentTranslocation
+A subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation).
+
+Roles
+* Agent = The person causing the violent translocation (e.g., shooter; invader)
+* Patient = The person, group of people or entity undergoing the violence (e.g., the person being shot)
+
