@@ -293,6 +293,8 @@ Roles:
 
 #### [TakingSomeoneUnderControl](https://github.com/globalise-huygens/nlp-event-detection/wiki#TakingSomeoneUnderControl)
 
+#### [Besieging](https://github.com/globalise-huygens/nlp-event-detection/wiki#Besieging)
+
 ## BeingDead
 Property where some organism is dead.
 
