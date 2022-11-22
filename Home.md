@@ -143,7 +143,7 @@ Roles:
 Property where someone is leader of some group of persons or organization
 
 Roles:  
-Patient = The person that is being a leader
+* Patient = The person that is being a leader
 
 #### Replacing
 The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where someone or something is replaced with someone or something else in a specific role or function.
