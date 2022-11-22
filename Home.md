@@ -253,6 +253,7 @@ The subclass of [Attacking](https://github.com/globalise-huygens/nlp-event-detec
 Roles:  
 * Agent = The organization or group of people that are besieging
 * Patient = The area or group of people that are being besieged
+* Instrument = Any instrument(s) being used to besiege/block
 
 #### TakingSomeoneUnderControl
 The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where someone takes control over some person or group of persons.
@@ -303,13 +304,11 @@ The subclass of [BiologicalEvent](https://github.com/globalise-huygens/nlp-event
 
 Roles:  
 * Patient = The person or animal that is dying
-* Agent = Cause of death
 
 ## BeingDestroyed
 Property where something is in a destroyed state.
 
 Roles:  
-* Agent = The person, object or event that has destroyed something
 * Patient = The object that is destroyed
 
 #### Destroying
@@ -324,7 +323,6 @@ Property where some human or animal suffers from a medical condition such as dis
 
 Roles:  
 Patient = The person that is suffering from a medical condition
-Agent = The medical condition that is being had
 
 #### Healing
 The subclass of [BiologicalEvent](https://github.com/globalise-huygens/nlp-event-detection/wiki#BiologicalEvent) where a human or animal heals after some injury or illness.
@@ -342,7 +340,6 @@ The subclass of [BiologicalEvent](https://github.com/globalise-huygens/nlp-event
 Property where some entity is in a damaged state
 
 Roles:  
-Agent = The person, object or event that has caused the damage
 Patient = The object that is damaged
 
 #### Repairing
