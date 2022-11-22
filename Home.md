@@ -428,7 +428,7 @@ Roles:
 * AgentPatient = The person(s) causing and/or undergoing the relationship change
 
 ### InternalChange
-DynamicEvent where some internal quality of an item changes.
+DynamicEvent where some internal quality of a person or entity changes.
 
 Roles:
 * Patient = The person or entity undergoing internal change
