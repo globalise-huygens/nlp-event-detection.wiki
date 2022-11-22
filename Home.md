@@ -422,7 +422,7 @@ Roles:
 * Patient = The person(s) undergoing the social status change (i.e., whose status is changed)
 
 ##### RelationshipChange
-A subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where some quantity is altered.
+A subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange).
 
 Roles:
 * AgentPatient = The person(s) causing and/or undergoing the relationship change
