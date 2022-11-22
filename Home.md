@@ -210,6 +210,7 @@ The subclass of [ViolentContest](https://github.com/globalise-huygens/nlp-event-
 
 Roles:  
 * Agent = The group of people that engages in a violent disturbance of the public order
+* Patient = The establishment /public order that is being disturbed
 
 #### War
 The subclass of [ViolentContest](https://github.com/globalise-huygens/nlp-event-detection/wiki#ViolentContest) where there is an armed conflict between different groups of people, two or more countries, etc.
