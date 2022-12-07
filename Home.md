@@ -93,10 +93,11 @@ Roles:
 * Benefactive = The person or organization that receives the (animate) object
 
 #### FinancialTransaction
-The subclass of [ChangeOfPossession](https://github.com/globalise-huygens/nlp-event-detection/wiki#ChangeOfPossession) where some item changes of ownership in exchange for money or other goods.
+The subclass of [ChangeOfPossession](https://github.com/globalise-huygens/nlp-event-detection/wiki#ChangeOfPossession) where some item changes of ownership in exchange for money or other goods, or when money is passed from one owner to another.
 
 Roles:  
-* Agent: The people causing the financial transaction
+* Agent: The person(s) exhanging something in the financial transaction
+* Benefactive: The person receiving something in the financial transaction
 * Patient: The entity that changes ownership
 
 #### Buying
