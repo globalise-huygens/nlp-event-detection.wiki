@@ -346,7 +346,7 @@ Roles:
 Patient = The object that is damaged
 
 #### Repairing
-The subclass of IntentionalEvent where some object is modified in such way that it works properly again or can be taken back into it’s intended function.
+The subclass of IntentionalEvent (ScalarChange?) where some object is modified in such way that it works properly again or can be taken back into it’s intended function.
 
 Roles:  
 * Agent = The person or organization that is repairing
