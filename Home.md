@@ -1,6 +1,7 @@
 Welcome to the nlp-event-detection wiki! This is the place where the most recent information for annotators is stored
 
-# GLOBALISE event classes and arguments defined (wiki version 2)
+# GLOBALISE event classes and arguments 
+## (wiki version 2)
 This Wiki page contains information on CEO/GLOBALISE events for annotators.
 
 This document is structured as follows: static events are headers and the dynamic events that influence them are listed underneath. Each event is defined alongside its arguments. 
