@@ -1,101 +1,113 @@
-Welcome to the nlp-event-detection wiki!
+Welcome to the nlp-event-detection wiki! This is the place where the most recent information for annotators is stored
 
-# Information for annotators
+# GLOBALISE event classes and arguments defined (wiki version 2)
 This Wiki page contains information on CEO/GLOBALISE events for annotators.
 
-Each time a property is defined with its most important roles, after which the changes that influence the property are defined with their most important roles. 
+This document is structured as follows: static events are headers and the dynamic events that influence them are listed underneath. Each event is defined alongside its arguments. 
 
+## TO EDIT
 ## BeingAtAPlace
-Property where some entity is at a location.
+Static Event where some entity is at a location.
 
-Roles:  
+Arguments:  
 * Patient = The person or object that is at a place
 * Location = The place where Patient is at
 
 #### Translocation
 The subclass of [IntentionalEvent](https://github.com/globalise-huygens/nlp-event-detection/wiki#IntentionalEvent) where physical objects or animate beings change from location."
 
-Roles:  
+Arguments:  
 * Patient = The person or object undergoing the translocation
+* Instrument = Vehicle (boat)
+Satellites:
 * Source = From where is Patient being translocated
 * Target = The planned end of the translocation
-* Instrument = Vehicle (boat)
-* Agent = Commissioning authority
+* Path = An intermediary stop that might be mentioned in the Translocation activity
+
 
 #### Leaving
 The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where someone or something leaves a location.
 
-Roles:  
+Arguments:  
 * Agent = The object, person or group of people that are leaving
-* Location = Where the leaving is taking place
 * Cargo = Cargo
 * Instrument = Vehicle (boat)
+Satellites:
+* Source = Where the leaving is taking place
 * Target = Where the Agent is planning to go
+* Path = An intermediary stop that might be mentioned in the Translocation activity
 
 #### Arriving
 The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where someone or something arrives at a location.
 
-Roles:  
+Arguments:  
 * Agent = The object, person or group of people that are arriving
-* Location = Where the arriving is taking place
 * Cargo = Cargo
 * Instrument = Vehicle (boat)
-* Source = Where the Agent has come from
+Satellites:
+* Source = Where the leaving is taking place
+* Target = Where the Agent is planning to go
+* Path = An intermediary stop that might be mentioned in the Translocation activity
 
 #### Voyage
 The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where a ship travels for a longer period of time.
 
-Roles:  
-* Patient = who/what is undergoing the voyage
-* Source = from where does the voyage start
-* Target = the planned endpoint of the voyage
+Arguments:  
+* Patient = Who/what is undergoing the voyage
+* Agent = Commissioning authority
 * Cargo = Cargo
 * Instrument = Vehicle (boat)
-* Agent = Commissioning authority
+Satellites:
+* Source = Where the voyage started
+* Target = The planned endpoint of the voyage
+* Path = An intermediary stop that might be mentioned in the Translocation activity
 
 #### Transportation
 The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where physical objects and animate beings together change from location and the physical object is not the means of translocation.
 
-Roles:  
+Arguments:  
 * Patient = Who or what is being transported (cargo)
 * Agent = Who is transporting
+* Instrument = with what is it being transported (ship)
+Satellites:
 * Source = From where is Patient being transported
-* Target = Where is Patient being transported to?
-* Instrument = ith what is it being transported (ship)
+* Target = What is the planned endpoint of the transportation
+* Path = An intermediary stop that might be mentioned in the Translocation activity
+
+## END EDIT
 
 ## HavingInPossession
 Property where someone holds on to someone or something for a period of time.
 
-Roles:  
+Arguments:  
 * Agent = The person or organization that has something or someone in possession
 * Patient = The person or object that is in possession of Agent
 
 #### ChangeOfPossession
 The subclass of IntentionalEvent where some entity changes possession. Note that this often but not necessarily implies a change of location of the entity.
-
-Roles:  
+Arguments:  
 * Patient: The person or thing that is changing possession
 * Agent: Possessor
 
 #### Getting
 The subclass of [ChangeOfPossession](https://github.com/globalise-huygens/nlp-event-detection/wiki#ChangeOfPossession) where a person gets or receives some item.
 
-Roles:  
+Arguments:  
 * Agent = The person or organization that gets something
 * Patient = The thing that the person or organization is getting
 
 #### Giving
 The subclass of [ChangeOfPossession](https://github.com/globalise-huygens/nlp-event-detection/wiki#ChangeOfPossession) where a person gives something to someone else.
 
-Roles:  
+Arguments:  
 * Agent = The person or organization that gives 
 * Patient = The (animate) object that the person or organization is giving
 * Benefactive = The person or organization that receives the (animate) object
 
-#### FinancialTransaction
+#### Trade
 The subclass of [ChangeOfPossession](https://github.com/globalise-huygens/nlp-event-detection/wiki#ChangeOfPossession) where some item changes of ownership in exchange for money or other goods, or when money is passed from one owner to another.
 
-Roles:  
+Arguments:  
 * Agent: The person(s) exhanging something in the financial transaction
 * Benefactive: The person receiving something in the financial transaction
 * Patient: The entity that changes ownership
@@ -103,61 +115,70 @@ Roles:
 #### Buying
 The subclass of [FinancialTransaction](https://github.com/globalise-huygens/nlp-event-detection/wiki#FinancialTransaction) where some entity changes of ownership in exchange for money. Note that the buyer is not necessarily the new owner of the entity.
 
-Roles:  
+Arguments:  
 * Agent = The person or organization that is buying
 * Patient = The (animate) object that is being bought
 * Benefactive = The person or organization from whom the (animate) object is being bought
+* Instrument: The entity Patient is being bought with
 
 #### Selling
 The subclass of [FinancialTransaction](https://github.com/globalise-huygens/nlp-event-detection/wiki#FinancialTransaction) where some entity changes of ownership in exchange for money.
 
-Roles:  
+Arguments:  
 * Agent = The person or organization that is selling
 * Patient = The (animate) object that is being sold
 * Benefactive = The person or organization to whom the (animate) object is being sold
+* Instrument: The entity Patient is being sold for
 
 ## BeingInARelationship
 Property where persons or organizations are in some relationship.
 
-Roles:  
+Arguments:  
 * Patient = the person(s) or organization(s) in a relationship 
 
 #### BeginningARelationship
 The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where people or organizations start or form a relationship with each other
 
-Roles:  
+Arguments:  
 * AgentPatient = The person(s) or organization(s) beginning a relationship
 
 #### EndingARelationship
 The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where people or organizations end a relationship with each other.
 
-Roles:  
+Arguments:  
 * AgentPatient = The person(s) or organization(s) ending a relationship
 
 #### AlteringARelationship
 The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where the status or nature of a relationship is altered.
 
-Roles:  
+Arguments:  
 * AgentPatient = The person(s) or organization(s) altering a relationship
 
 ## BeingLeader
 Property where someone is leader of some group of persons or organization
 
-Roles:  
+Arguments:  
 * Patient = The person that is being a leader
 
 #### Replacing
 The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where someone or something is replaced with someone or something else in a specific role or function.
 
-Roles:  
+Arguments:  
 * Patient = The person that is being replaced
 * Agent = The person that replaces 
 * Benefactive = The person that Patient is being replaced with
 
+#### Election
+The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where someone is elected to be in a specific role or function.
+
+Arguments:  
+* Patient = The person that is being elected
+* Agent = The person/organization that elects
+
 ## BeingEmployed
 Property where someone is working in a position and is compensated for her work by some form of payment.
 
-Roles:  
+Arguments:  
 * Agent = The person or organization who is doing the employing
 * Patient = The person that is being employed
 
@@ -166,39 +187,46 @@ Roles:
 #### JoiningAnOrganization
 The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where someone starts working as an employee for some organization.
 
-Roles:  
+Arguments:  
 * Agent = The person that joins an organization
 * Patient = The organization that is joined
 
 #### LeavingAnOrganization
 The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where a person stops working as an employee for an organization.
 
-Roles:  
+Arguments:  
 * Agent = The person that leaves an organization
 * Patient = The organization that is being left
 
-## Collaboration
-Property where people work together for some period of time.
+## HavingContractualAgreement
+Static event where two polities have a contractual agreement. 
 
-Roles:  
+Arguments:  
 * Patient = the person(s) or organization(s) that are collaborating
 
 #### BeginningContractualAgreement
 The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where two parties enter in an agreement described in a contract.
 
-Roles:  
+Arguments:  
 * AgentPatient = The person(s) or organization(s) beginning a contractual agreement
 
 #### EndingContractualAgreement
 The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where a contract between two parties is broken by one or both of the parties involved, either by illegally breaking the contract or ending it together.
 
-Roles:  
+Arguments:  
 * AgentPatient = The person(s) or organization(s) ending a contract
+
+#### ExtendingContractualAgreement
+The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where a contract between two parties is extended by one or both of the parties involved.
+
+Arguments:  
+* AgentPatient = The person(s) or organization(s) extending a contract
+
 
 ## BeingInConflict
 Property where two people or groups of people are in conflict with each other
 
-Roles:  
+Arguments:  
 * Patient = The person(s) or organization(s) participating in the conflict
 
 #### ViolentContest
@@ -206,44 +234,47 @@ The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-eve
 
 * AgentPatient =The person(s) or organization(s) participating in the violent contest
 
-#### Riot
-The subclass of [ViolentContest](https://github.com/globalise-huygens/nlp-event-detection/wiki#ViolentContest) where some group of people engage in a violent disturbance of the public order.
+#### Unrest
+The subclass of [ViolentContest](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where there is unrest within an organization or polity that includes violence.
 
-Roles:  
+#### Riot
+The subclass of [Unrest](https://github.com/globalise-huygens/nlp-event-detection/wiki#ViolentContest) where some group of people engage in a violent disturbance of the public order.
+
+Arguments:  
 * Agent = The group of people that engages in a violent disturbance of the public order
 * Patient = The establishment /public order that is being disturbed
 
 #### War
 The subclass of [ViolentContest](https://github.com/globalise-huygens/nlp-event-detection/wiki#ViolentContest) where there is an armed conflict between different groups of people, two or more countries, etc.
 
-Roles:  
+Arguments:  
 * AgentPatient = The group(s) of people or organization(s) participating in the war
 
 #### Uprising
-The subclass of [ViolentContest](https://github.com/globalise-huygens/nlp-event-detection/wiki#ViolentContest) where humans rise against some authority.
+The subclass of [Unrest](https://github.com/globalise-huygens/nlp-event-detection/wiki#ViolentContest) where humans rise against some authority.
 
-Roles:  
+Arguments:  
 * Agent = The humans that are rising against some authority
 * Patient = The authority against whom some group of people is rising 
 
 #### Mutiny
 The subclass of [Uprising](https://github.com/globalise-huygens/nlp-event-detection/wiki#Uprising) where a group of people rise against some authority, especially used for rebellion at ships or in armies.
 
-Roles:  
+Arguments:  
 * Agent = The humans that are rising against some authority, either on a ship or within an army
 * Patient = The authority (ship or army) against whom some group of people is rising
 
 #### PoliticalRevolution
 The subclass of [Uprising](https://github.com/globalise-huygens/nlp-event-detection/wiki#Uprising) where some government is violently overthrown and replaced by another government.
 
-Roles:  
+Arguments:  
 * Agent = The group of people overthrowing a government
 * Patient = The government that is being overthrown
 
 #### Attacking
 The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where someone or something is assaulted with the intention to cause some harm.
 
-Roles:  
+Arguments:  
 * Agent = The person/organization/group of people that attacks
 * Patient = The person/organization/group of people that is under attack
 * Instrument = Any weapon(s) being used to attack
@@ -251,37 +282,29 @@ Roles:
 #### Besieging
 The subclass of [Attacking](https://github.com/globalise-huygens/nlp-event-detection/wiki#Attacking) where some location is being surrounded and blocked by enemy troops with the aim to cause the surrender of the besieged.
 
-Roles:  
+Arguments:  
 * Agent = The organization or group of people that are besieging
 * Patient = The area or group of people that are being besieged
 * Instrument = Any instrument(s) being used to besiege/block
 
-#### TakingSomeoneUnderControl
-The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where someone takes control over some person or group of persons.
+#### TakingUnderControl
+The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where someone takes control over some person, group of persons or entity (ship).
 
-Roles:  
-* Agent = The person or organization taking someone under control
-* Patient = The person that is being taken under control
+Arguments:  
+* Agent = The person or organization taking some entity under control
+* Patient = The entity that is being taken under control
 
-#### ViolentTranslocation
-A subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation).
+#### Enslaving
+The subclass of [TakingUnderControl](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where someone takes control over some person or group of persons.
 
-Roles
-* Agent = The person causing the violent translocation (e.g., shooter; invader)
-* Patient = The person, group of people or entity undergoing the violence (e.g., the person being shot)
-
-#### Shooting
-The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where some object is released from some weapon and is is fired through air with the intention to cause harm or damage.
-
-Roles:  
-* Agent = The person that is shooting
-* Patient = The person, object or group of people that is being shot
-* Instrument = The weapon used
+Arguments:  
+* Agent = The person or organization taking people
+* Patient = The person or group of persons that is being taken under control
 
 #### Invasion
 The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where some country or location is unwelcomely intruded by some armed forces.
 
-Roles:  
+Arguments:  
 * Agent = The organization or group of people that is invading
 * Patient = The area, country or polity that is being invaded
 
