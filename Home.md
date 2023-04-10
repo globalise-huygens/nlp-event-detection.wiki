@@ -86,6 +86,7 @@ Arguments:
 
 #### ChangeOfPossession
 The subclass of IntentionalEvent where some entity changes possession. Note that this often but not necessarily implies a change of location of the entity.
+
 Arguments:  
 * Patient: The person or thing that is changing possession
 * Agent: Possessor
