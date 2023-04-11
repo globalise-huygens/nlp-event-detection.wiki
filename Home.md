@@ -16,7 +16,7 @@ Arguments:
 * Location = The place where Patient is at
 
 #### Translocation
-The subclass of [IntentionalEvent](https://github.com/globalise-huygens/nlp-event-detection/wiki#IntentionalEvent) where physical objects or animate beings change from location."
+DynamicEvent where physical objects or animate beings change from location."
 
 Arguments:  
 * Patient = The person or object undergoing the translocation
@@ -82,7 +82,7 @@ Arguments:
 * Patient = The person or object that is in possession of Agent
 
 #### ChangeOfPossession
-The subclass of IntentionalEvent where some entity changes possession. Note that this often but not necessarily implies a change of location of the entity.
+DynamicEvent where some entity changes possession. Note that this often but not necessarily implies a change of location of the entity.
 
 Arguments:  
 * Patient: The person or thing that is changing possession
@@ -386,28 +386,28 @@ Arguments:
 Patient = The object that is damaged
 
 #### Repairing
-The subclass of IntentionalEvent (ScalarChange?) where some object is modified in such way that it works properly again or can be taken back into it’s intended function.
+The subclass of [ScalarChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#ScalarChange) where some object is modified in such way that it works properly again or can be taken back into it’s intended function.
 
 Arguments:  
 * Agent = The person or organization that is repairing
 * Patient = The object that is being repaired
 
 #### Damaging
-The subclass of InternalChange where something gets damaged.
+The subclass of [ScalarChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#ScalarChange) where something gets damaged.
 
 Arguments:  
 * Agent = The object or event that is causing damage
 * Patient = The object or organization that is being damaged
 
 #### IntentionalDamaging
-The subclass of IntentionalEvent where someone damages something.
+The subclass of [Damaging](https://github.com/globalise-huygens/nlp-event-detection/wiki#Damaging) where someone damages something.
 
 Arguments:  
 * Agent = The person or organization that is causing damage
 * Patient = The object or organization that is being damaged
 
 ## HavingInternalState+
-Property where someone or something (which can also be something intangible) is in a better state relatively to an earlier moment.
+Static event where someone or something (which can also be something intangible) is in a better state relatively to an earlier moment.
 
 Arguments:  
 Patient = The person or object that is having internal state +
@@ -417,7 +417,7 @@ Patient = The person or object that is having internal state +
 #### [Healing](https://github.com/globalise-huygens/nlp-event-detection/wiki#Healing)
 
 ## HavingInternalState-
-Property where someone or something (which can also be something intangible) is in a worse state relatively to an earlier moment
+Static event where someone or something (which can also be something intangible) is in a worse state relatively to an earlier moment
 
 Arguments:
 Patient = The person or object that is having internal state -
@@ -430,55 +430,48 @@ Patient = The person or object that is having internal state -
 
 ## Dynamic events that do not automatically implicate a change of state 
 
-### IntentionalEvent
-DynamicEvent where some event is carried out by some cognitive agent. 
-
-Arguments:  
-* Patient = The person or entity undergoing the event
-* Agent = The cognitive agent carrying out or causing the event
-
-#### Mismanagement
-The subclass of [IntentionalEvent](https://github.com/globalise-huygens/nlp-event-detection/wiki#IntentionalEvent).
+### Mismanagement
+Dynamic event (...)
 
 Arguments:  
 * Agent: The person or organization causing mismanagement
 * Patient: The (group of) people or area being mismanaged. 
 
-#### SocialInteraction
-The subclass of [IntentionalEvent](https://github.com/globalise-huygens/nlp-event-detection/wiki#IntentionalEvent)  where people interact.
+### SocialInteraction
+Dynamic event where people interact.
 
 Arguments:  
 * AgentPatient = The person(s) entering in and undergoing some type of social interaction
 
-##### Request
+#### Request
 The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where a person or organization requests something. 
 
 * Agent =The person(s) or organization(s) requesting someting
 * Patient = The person or organization being requested someting
 
-##### ForceToAct
+#### ForceToAct
 The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where a person or organization forces a second party to act in some way. 
 
 * Agent =The person(s) or organization(s) forcing a person, group of persons or organization
 * Patient = The person, group of persons or organization being forced
 
-##### Encounter
+#### Encounter
 The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where people, organizations or ships meet each other, either planned or unplanned. 
 
 * Patient: The entities undergoing the encounter
 
-###### Visit
+##### Visit
 The subclass of [Encounter](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where a person or organization goes to visit another person or organization. This event includes diplomatic and non-diplomatic visits. 
 
 * Agent: The entity paying a visit
 * Patient: The entity being visited
 
-##### ViolentContest
+#### ViolentContest
 The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where two parties interact in a hostile manner.
 
 * AgentPatient =The person(s) or organization(s) participating in the violent contest
 
-##### Attacking
+#### Attacking
 The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where someone or something is assaulted with the intention to cause some harm.
 
 Arguments:  
@@ -486,14 +479,14 @@ Arguments:
 * Patient = The person/organization/group of people that is under attack
 * Instrument = Any weapon(s) being used to attack
 
-#### SocialStatusChange
-The subclass of [IntentionalEvent](https://github.com/globalise-huygens/nlp-event-detection/wiki#IntentionalEvent) where the social status of a person or organization is altered in some way.
+### SocialStatusChange
+Dynamic event where the social status of a person or organization is altered in some way.
 
 Arguments:
 * Agent = The person(s) causing the social status change
 * Patient = The person(s) undergoing the social status change (i.e., whose status is changed)
 
-##### RelationshipChange
+#### RelationshipChange
 A subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange).
 
 Arguments:
@@ -507,7 +500,7 @@ Arguments:
 * Agent = The person or entity causing internal change
 
 #### BiologicalEvent
-The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#IntentionalEvent) where some event happens within an organism.
+The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#InternalChange) where some event happens within an organism.
 
 Arguments:
 * Patient = The person or entity undergoing the biological event
@@ -521,20 +514,20 @@ Arguments:
 * Agent = The person or entity causing the scalar change
 
 ##### QuantityChange
-The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#InternalChange) where some quantity is altered.
+The subclass of [ScalarChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#ScalarChange) where some quantity is altered.
 
 Arguments:
 * Patient = The person or entity undergoing the quantity change
 * Agent = The person or entity causing the quantity change
 
 ###### Increasing
-The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#InternalChange) where some physical quantity or value is increased
+The subclass of [QuantityChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#QuantityChange) where some physical quantity or value is increased
 
 Arguments:  
 * Patient = The thing or concept that is being increased
 * Agent = The thing that causes Patient to increase
 
-#### Decreasing
+###### Decreasing
 The subclass of [QuantityChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#QuantityChange) where some physical quantity or value is decreased.
 
 Arguments:  
