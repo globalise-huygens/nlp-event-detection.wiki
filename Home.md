@@ -6,8 +6,7 @@ This Wiki page contains information on CEO/GLOBALISE events for annotators.
 
 This document is structured as follows: static events are headers and the dynamic events that influence them are listed underneath. Each event is defined alongside its arguments. 
 
-This is version 2 of the event wiki. See version 1 here: https://pad.nixnet.services/s/-hPRT1JZp#
-
+This is version 2 of the event wiki. See version 1 here: [Wiki Version 1](https://pad.nixnet.services/s/-hPRT1JZp#)
 
 ## BeingAtAPlace
 Static Event where some entity is at a location.
