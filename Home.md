@@ -359,6 +359,12 @@ Arguments:
 * Agent = The person, organization, object or event that is causing something to be destroyed
 * Patient = The object that is being destroyed
 
+#### Sinking
+The subclass of [DynamicEvent] where a ship sinks
+
+Arguments:  
+* Patient = What is sinking (ship)
+
 ## HavingAMedicalCondition
 Property where some human or animal suffers from a medical condition such as diseases, chronic diseases and disabilities.
 
