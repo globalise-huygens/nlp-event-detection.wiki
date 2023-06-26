@@ -1,6 +1,7 @@
 Welcome to the nlp-event-detection wiki! This is the place where the most recent information for annotators is stored
 
 # GLOBALISE event classes and arguments 
+NB: 'Satellites' are event arguments that are not *participants* of an event and are not necessary for the semantics of an event, but contain relevant information. An example is the location of a 'War' event.
 
 This Wiki page contains information on CEO/GLOBALISE events for annotators.
 
