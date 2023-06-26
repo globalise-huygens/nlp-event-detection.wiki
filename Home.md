@@ -9,7 +9,7 @@ This document is structured as follows: static events are headers and the dynami
 
 This is version 2 of the event wiki. See version 1 here: [Wiki Version 1](https://pad.nixnet.services/s/-hPRT1JZp#)
 
-**NB: 'Satellites' are event arguments that are not _participants_ of an event and are not necessary for the semantics of an event, but contain relevant information. An example is the location of a 'War' event.**
+**NB: 'Satellites' are event arguments that are not _participants_ of an event and are not necessary for the semantics of an event, but contain relevant information. An example is the _location_ of a 'War' event.**
 
 ## BeingAtAPlace
 Static Event where some entity is at a location.
