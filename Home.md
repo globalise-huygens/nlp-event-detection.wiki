@@ -10,6 +10,9 @@ This is version 2 of the event wiki. See version 1 here: [Wiki Version 1](https:
 
 **NB: 'Satellites' are event arguments that are not _participants_ of an event and are not necessary for the semantics of an event, but contain relevant information. An example is the _location_ of a 'StartingAWar' event.**
 
+When [cloning this wiki](https://github.com/globalise-huygens/nlp-event-detection.wiki.git), the `get_tagset.py` script (included in the wiki repo) can be used to generate two tagset JSON files that can be used in the annotation tool.
+
+
 ## BeingAtAPlace
 
 Static Event where some entity is at a location.
