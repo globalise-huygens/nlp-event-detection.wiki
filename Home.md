@@ -147,7 +147,7 @@ Arguments:
 - Patient = The (animate) object that the person or organization is giving
 - Benefactive = The person or organization that receives the (animate) object
 
-#### Trade
+#### FinancialTransaction
 
 The subclass of [ChangeOfPossession](https://github.com/globalise-huygens/nlp-event-detection/wiki#ChangeOfPossession) where some item changes of ownership in exchange for money or other goods, or when money is passed from one owner to another.
 
