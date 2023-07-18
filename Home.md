@@ -149,7 +149,7 @@ Arguments:
 
 #### Trade
 
-The subclass of [ChangeOfPossession](https://github.com/globalise-huygens/nlp-event-detection/wiki#ChangeOfPossession) where some item changes of ownership in exchange for money or other goods, or when money is passed from one owner to another.
+The subclass of [ChangeOfPossession](https://github.com/globalise-huygens/nlp-event-detection/wiki#ChangeOfPossession) where some item changes of ownership in exchange for money or other goods.
 
 Arguments:
 
@@ -158,7 +158,7 @@ Arguments:
 
 #### FinancialTransaction
 
-The subclass of [Trade](https://github.com/globalise-huygens/nlp-event-detection/wiki#Trade) where a monetary value changes ownership.
+The subclass of [ChangeOfPossession](https://github.com/globalise-huygens/nlp-event-detection/wiki#Trade) where a monetary value changes ownership.
 
 Arguments:
 
@@ -168,7 +168,7 @@ Arguments:
 
 #### Buying
 
-The subclass of [FinancialTransaction](https://github.com/globalise-huygens/nlp-event-detection/wiki#FinancialTransaction) and [Trade](https://github.com/globalise-huygens/nlp-event-detection/wiki#Trade) where some entity changes of ownership in exchange for another entity or money.
+The subclass of [Trade](https://github.com/globalise-huygens/nlp-event-detection/wiki#Trade) where some entity changes of ownership in exchange for another entity or money.
 
 Arguments:
 
@@ -179,7 +179,7 @@ Arguments:
 
 #### Selling
 
-The subclass of [FinancialTransaction](https://github.com/globalise-huygens/nlp-event-detection/wiki#FinancialTransaction) and [Trade](https://github.com/globalise-huygens/nlp-event-detection/wiki#Trade) where some entity changes of ownership in exchange for another entity or money.
+The subclass of [Trade](https://github.com/globalise-huygens/nlp-event-detection/wiki#Trade) where some entity changes of ownership in exchange for another entity or money.
 
 Arguments:
 
