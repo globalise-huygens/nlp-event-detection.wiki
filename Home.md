@@ -454,7 +454,7 @@ Arguments:
 
 #### Dying
 
-The subclass of [BiologicalEvent](https://github.com/globalise-huygens/nlp-event-detection/wiki#BiologicalEvent) where someone is dying, ultimately resulting in death.
+The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#InternalChange) where someone is dying, ultimately resulting in death.
 
 Arguments:
 
@@ -504,7 +504,7 @@ Patient = The person that is suffering from a medical condition
 
 #### Healing
 
-The subclass of [BiologicalEvent](https://github.com/globalise-huygens/nlp-event-detection/wiki#BiologicalEvent) where a human or animal heals after some injury or illness.
+The subclass of [ScalarChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#ScalarChange) where a human or animal heals after some injury or illness.
 
 Arguments:
 
@@ -513,7 +513,7 @@ Arguments:
 
 #### FallingIll
 
-The subclass of [BiologicalEvent](https://github.com/globalise-huygens/nlp-event-detection/wiki#BiologicalEvent) where a human or animal falls ill or suffers an injury.
+The subclass of [ScalarChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#ScalarChange) where a human or animal falls ill or suffers an injury.
 
 Arguments:
 
@@ -678,15 +678,6 @@ Arguments:
 
 - Patient = The person or entity undergoing internal change
 - Agent = The person or entity causing internal change
-
-#### BiologicalEvent
-
-The subclass of [InternalChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#InternalChange) where some event happens within an organism.
-
-Arguments:
-
-- Patient = The person or entity undergoing the biological event
-- Agent = The person or entity causing the biological event
 
 #### ScalarChange
 
