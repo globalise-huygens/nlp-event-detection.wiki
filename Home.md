@@ -147,7 +147,7 @@ Arguments:
 - Patient = The (animate) object that the person or organization is giving
 - Benefactive = The person or organization that receives the (animate) object
 
-#### FinancialTransaction
+#### Trade
 
 The subclass of [ChangeOfPossession](https://github.com/globalise-huygens/nlp-event-detection/wiki#ChangeOfPossession) where some item changes of ownership in exchange for money or other goods, or when money is passed from one owner to another.
 
@@ -156,9 +156,19 @@ Arguments:
 - Agent = The person(s)/party exhanging something
 - Patient = The entity that changes ownership
 
+#### FinancialTransaction
+
+The subclass of [Trade](https://github.com/globalise-huygens/nlp-event-detection/wiki#Trade) where a monetary value changes ownership.
+
+Arguments:
+
+- Agent = The person(s)/party exhanging money
+- Patient = The entity that changes ownership (the money)
+
+
 #### Buying
 
-The subclass of [FinancialTransaction](https://github.com/globalise-huygens/nlp-event-detection/wiki#FinancialTransaction) where some entity changes of ownership in exchange for money.
+The subclass of [FinancialTransaction](https://github.com/globalise-huygens/nlp-event-detection/wiki#FinancialTransaction) and [Trade](https://github.com/globalise-huygens/nlp-event-detection/wiki#Trade) where some entity changes of ownership in exchange for another entity or money.
 
 Arguments:
 
@@ -169,7 +179,7 @@ Arguments:
 
 #### Selling
 
-The subclass of [FinancialTransaction](https://github.com/globalise-huygens/nlp-event-detection/wiki#FinancialTransaction) where some entity changes of ownership in exchange for money.
+The subclass of [FinancialTransaction](https://github.com/globalise-huygens/nlp-event-detection/wiki#FinancialTransaction) and [Trade](https://github.com/globalise-huygens/nlp-event-detection/wiki#Trade) where some entity changes of ownership in exchange for another entity or money.
 
 Arguments:
 
@@ -267,6 +277,14 @@ Arguments:
 - Patient = The organization that is being left
 
 ## HavingContractualAgreement
+
+Static event where two polities have a contractual agreement.
+
+Arguments:
+
+- Patient = the person(s) or organization(s) that are collaborating under a contract
+
+## Collaboration
 
 Static event where two polities have a contractual agreement.
 
