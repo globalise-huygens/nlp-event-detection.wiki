@@ -546,14 +546,6 @@ Arguments:
 - Agent = The object or event that is causing damage
 - Patient = The object or organization that is being damaged
 
-#### IntentionalDamaging
-
-The subclass of [Damaging](https://github.com/globalise-huygens/nlp-event-detection/wiki#Damaging) where someone damages something.
-
-Arguments:
-
-- Agent = The person or organization that is causing damage
-- Patient = The object or organization that is being damaged
 
 ## HavingInternalState+
 
