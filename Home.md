@@ -408,7 +408,7 @@ Arguments:
 
 #### Invasion
 
-The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where some country or location is unwelcomely intruded by some armed forces.
+The subclass of [Attacking](https://github.com/globalise-huygens/nlp-event-detection/wiki#Attacking) where some country or location is unwelcomely intruded by some armed forces.
 
 Arguments:
 
@@ -645,7 +645,7 @@ Arguments:
 
 #### Attacking
 
-The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where someone or something is assaulted with the intention to cause some harm.
+The subclass of [ViolentContest](https://github.com/globalise-huygens/nlp-event-detection/wiki#ViolentContest) where someone or something is assaulted with the intention to cause some harm.
 
 Arguments:
 
