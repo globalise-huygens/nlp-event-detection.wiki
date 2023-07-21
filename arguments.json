@@ -1,0 +1,48 @@
+{
+    "name": "GLOBALISE Annotation 2023 - Events (arguments)",
+    "description": "2023-07-21",
+    "language": "en",
+    "tags": [
+        {
+            "tag_name": "Agent",
+            "tag_description": null
+        },
+        {
+            "tag_name": "AgentPatient",
+            "tag_description": null
+        },
+        {
+            "tag_name": "Benefactive",
+            "tag_description": null
+        },
+        {
+            "tag_name": "Cargo",
+            "tag_description": null
+        },
+        {
+            "tag_name": "Instrument",
+            "tag_description": null
+        },
+        {
+            "tag_name": "Location",
+            "tag_description": null
+        },
+        {
+            "tag_name": "Path",
+            "tag_description": null
+        },
+        {
+            "tag_name": "Patient",
+            "tag_description": null
+        },
+        {
+            "tag_name": "Source",
+            "tag_description": null
+        },
+        {
+            "tag_name": "Target",
+            "tag_description": null
+        }
+    ],
+    "create_tag": false
+}

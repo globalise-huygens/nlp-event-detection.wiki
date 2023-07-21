@@ -1,0 +1,316 @@
+{
+    "name": "GLOBALISE Annotation 2023 - Events",
+    "description": "2023-07-21",
+    "language": "en",
+    "tags": [
+        {
+            "tag_name": "AlteringARelationship",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#AlteringARelationship"
+        },
+        {
+            "tag_name": "Arriving",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Arriving"
+        },
+        {
+            "tag_name": "Attacking",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Attacking"
+        },
+        {
+            "tag_name": "BeginningARelationship",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#BeginningARelationship"
+        },
+        {
+            "tag_name": "BeginningContractualAgreement",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#BeginningContractualAgreement"
+        },
+        {
+            "tag_name": "BeingAtAPlace",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#BeingAtAPlace"
+        },
+        {
+            "tag_name": "BeingAtPeace",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#BeingAtPeace"
+        },
+        {
+            "tag_name": "BeingDamaged",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#BeingDamaged"
+        },
+        {
+            "tag_name": "BeingDead",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#BeingDead"
+        },
+        {
+            "tag_name": "BeingDestroyed",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#BeingDestroyed"
+        },
+        {
+            "tag_name": "BeingEmployed",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#BeingEmployed"
+        },
+        {
+            "tag_name": "BeingInARelationship",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#BeingInARelationship"
+        },
+        {
+            "tag_name": "BeingInConflict",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#BeingInConflict"
+        },
+        {
+            "tag_name": "BeingInDebt",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#BeingInDebt"
+        },
+        {
+            "tag_name": "BeingLeader",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#BeingLeader"
+        },
+        {
+            "tag_name": "Besieging",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Besieging"
+        },
+        {
+            "tag_name": "Buying",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Buying"
+        },
+        {
+            "tag_name": "ChangeOfPossession",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#ChangeOfPossession"
+        },
+        {
+            "tag_name": "Collaboration",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Collaboration"
+        },
+        {
+            "tag_name": "Damaging",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Damaging"
+        },
+        {
+            "tag_name": "Decreasing",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Decreasing"
+        },
+        {
+            "tag_name": "Destroying",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Destroying"
+        },
+        {
+            "tag_name": "Dying",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Dying"
+        },
+        {
+            "tag_name": "Election",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Election"
+        },
+        {
+            "tag_name": "Encounter",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Encounter"
+        },
+        {
+            "tag_name": "EndingARelationship",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#EndingARelationship"
+        },
+        {
+            "tag_name": "EndingAWar",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#EndingAWar"
+        },
+        {
+            "tag_name": "EndingConflict",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#EndingConflict"
+        },
+        {
+            "tag_name": "EndingContractualAgreement",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#EndingContractualAgreement"
+        },
+        {
+            "tag_name": "Enslaving",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Enslaving"
+        },
+        {
+            "tag_name": "ExtendingContractualAgreement",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#ExtendingContractualAgreement"
+        },
+        {
+            "tag_name": "FallingIll",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#FallingIll"
+        },
+        {
+            "tag_name": "FinancialTransaction",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#FinancialTransaction"
+        },
+        {
+            "tag_name": "ForceToAct",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#ForceToAct"
+        },
+        {
+            "tag_name": "Getting",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Getting"
+        },
+        {
+            "tag_name": "Giving",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Giving"
+        },
+        {
+            "tag_name": "HavingAMedicalCondition",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#HavingAMedicalCondition"
+        },
+        {
+            "tag_name": "HavingContractualAgreement",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#HavingContractualAgreement"
+        },
+        {
+            "tag_name": "HavingInPossession",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#HavingInPossession"
+        },
+        {
+            "tag_name": "HavingInternalState+",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#HavingInternalState+"
+        },
+        {
+            "tag_name": "HavingInternalState-",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#HavingInternalState-"
+        },
+        {
+            "tag_name": "Healing",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Healing"
+        },
+        {
+            "tag_name": "Increasing",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Increasing"
+        },
+        {
+            "tag_name": "IntentionalDamaging",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#IntentionalDamaging"
+        },
+        {
+            "tag_name": "InternalChange",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#InternalChange"
+        },
+        {
+            "tag_name": "Invasion",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Invasion"
+        },
+        {
+            "tag_name": "JoiningAnOrganization",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#JoiningAnOrganization"
+        },
+        {
+            "tag_name": "Killing",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Killing"
+        },
+        {
+            "tag_name": "Leaving",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Leaving"
+        },
+        {
+            "tag_name": "LeavingAnOrganization",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#LeavingAnOrganization"
+        },
+        {
+            "tag_name": "LosingPossession",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#LosingPossession"
+        },
+        {
+            "tag_name": "Mismanagement",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Mismanagement"
+        },
+        {
+            "tag_name": "Mutiny",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Mutiny"
+        },
+        {
+            "tag_name": "Occupation",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Occupation"
+        },
+        {
+            "tag_name": "PoliticalRevolution",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#PoliticalRevolution"
+        },
+        {
+            "tag_name": "QuantityChange",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#QuantityChange"
+        },
+        {
+            "tag_name": "RelationshipChange",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#RelationshipChange"
+        },
+        {
+            "tag_name": "Repairing",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Repairing"
+        },
+        {
+            "tag_name": "Replacing",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Replacing"
+        },
+        {
+            "tag_name": "Request",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Request"
+        },
+        {
+            "tag_name": "Riot",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Riot"
+        },
+        {
+            "tag_name": "ScalarChange",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#ScalarChange"
+        },
+        {
+            "tag_name": "Selling",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Selling"
+        },
+        {
+            "tag_name": "Sinking",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Sinking"
+        },
+        {
+            "tag_name": "SocialInteraction",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction"
+        },
+        {
+            "tag_name": "SocialStatusChange",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange"
+        },
+        {
+            "tag_name": "StartingAWar",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#StartingAWar"
+        },
+        {
+            "tag_name": "StartingConflict",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#StartingConflict"
+        },
+        {
+            "tag_name": "TakingUnderControl",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#TakingUnderControl"
+        },
+        {
+            "tag_name": "Trade",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Trade"
+        },
+        {
+            "tag_name": "Translocation",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation"
+        },
+        {
+            "tag_name": "Transportation",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Transportation"
+        },
+        {
+            "tag_name": "Unrest",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Unrest"
+        },
+        {
+            "tag_name": "Uprising",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Uprising"
+        },
+        {
+            "tag_name": "ViolentContest",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#ViolentContest"
+        },
+        {
+            "tag_name": "Visit",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Visit"
+        },
+        {
+            "tag_name": "Voyage",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Voyage"
+        }
+    ],
+    "create_tag": false
+}
