@@ -530,7 +530,7 @@ Patient = The object that is damaged
 
 #### Repairing
 
-The subclass of [ScalarChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#ScalarChange) where some object is modified in such way that it works properly again or can be taken back into it’s intended function.
+The subclass of [ScalarChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#ScalarChange) where some tangible object is modified in such way that it works properly again or can be taken back into it’s intended function.
 
 Arguments:
 
@@ -539,7 +539,7 @@ Arguments:
 
 #### Damaging
 
-The subclass of [ScalarChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#ScalarChange) where something gets damaged.
+The subclass of [ScalarChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#ScalarChange) where some tangible entity gets damaged.
 
 Arguments:
 
