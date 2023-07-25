@@ -618,9 +618,9 @@ Arguments:
 
 - Patient = The entities undergoing the encounter
 
-##### Visit
+#### Visit
 
-The subclass of [Encounter](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where a person or organization goes to visit another person or organization. This event includes diplomatic and non-diplomatic visits.
+The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where a person or organization goes to visit another person or organization. This event includes diplomatic and non-diplomatic visits.
 
 Arguments:
 
