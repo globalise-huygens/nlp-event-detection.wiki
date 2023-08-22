@@ -286,7 +286,7 @@ Arguments:
 
 ## Collaboration
 
-Static event where two polities have a contractual agreement.
+Static event where two people, polities or organisations are in some way collaborating.
 
 Arguments:
 
