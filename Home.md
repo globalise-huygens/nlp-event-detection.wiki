@@ -286,7 +286,7 @@ Arguments:
 
 ## Collaboration
 
-Static event where two people, polities or organisations are in some way collaborating.
+Static event where two people, polities or organisations are in some way collaborating (not always voluntarily).
 
 Arguments:
 
