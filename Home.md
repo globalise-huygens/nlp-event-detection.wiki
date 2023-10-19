@@ -69,7 +69,7 @@ Satellites:
 
 #### Voyage
 
-The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where a ship travels for a longer period of time.
+The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where a ship or group of ships travels for a longer period of time.
 
 Arguments:
 
