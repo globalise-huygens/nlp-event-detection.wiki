@@ -322,7 +322,7 @@ The subclass of [StaticEvent](https://github.com/globalise-huygens/nlp-event-det
 
 #### Uprising
 
-The subclass of [Unrest](https://github.com/globalise-huygens/nlp-event-detection/wiki#ViolentContest) where humans rise against some authority.
+The subclass of [ViolentContest](https://github.com/globalise-huygens/nlp-event-detection/wiki#ViolentContest) where humans rise against some authority.
 
 Arguments:
 
