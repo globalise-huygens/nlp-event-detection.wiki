@@ -24,12 +24,13 @@ Arguments:
 
 #### Translocation
 
-DynamicEvent where physical objects or animate beings change from location."
+DynamicEvent where physical objects or animate beings change from location.
 
 Arguments:
 
-- Patient = The person or object undergoing the translocation
-- Instrument = Vehicle (boat)
+- Patient = The person or object undergoing the translocation 
+- Instrument = Vehicle (for example a boat)
+- Agent = The person or object carrying out the translocation (for example the captain of a ship)
 
 Satellites:
 
@@ -145,7 +146,7 @@ Arguments:
 
 - Agent = The person or organization that gives
 - Patient = The (animate) object that the person or organization is giving
-- Benefactive = The person or organization that receives the (animate) object
+- Beneficiary = The person or organization that receives the (animate) object
 
 #### Trade
 
@@ -174,7 +175,7 @@ Arguments:
 
 - Agent = The person or organization that is buying
 - Patient = The (animate) object that is being bought
-- Benefactive = The person or organization from whom the (animate) object is being bought
+- Beneficiary = The person or organization from whom the (animate) object is being bought
 - Instrument = The entity Patient is being bought with (money or a good for example)
 
 #### Selling
@@ -185,7 +186,7 @@ Arguments:
 
 - Agent = The person or organization that is selling
 - Patient = The (animate) object(s) that is being sold
-- Benefactive = The person or organization to whom the (animate) object(s) is being sold
+- Beneficiary = The person or organization to whom the (animate) object(s) is being sold
 - Instrument = The entity Patient is being sold for (money or a good for example)
 
 ## BeingInARelationship
@@ -236,7 +237,7 @@ Arguments:
 
 - Patient = The person that is being replaced
 - Agent = The person that replaces
-- Benefactive = The person that Patient is being replaced with
+- Beneficiary = The person that Patient is being replaced with
 
 #### Election
 
