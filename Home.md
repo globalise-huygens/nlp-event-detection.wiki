@@ -714,6 +714,10 @@ Arguments:
 
 DynamicEvent where a person or organization has a debt
 
+patient = The person / organization / entity that has a debt
+
 ### BeingAtPeace
 
 DynamicEvent where two parties are explicitly at peace.
+
+patient = The person(s) / organization(s) that are at peace
