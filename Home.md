@@ -38,6 +38,10 @@ Satellites:
 - Target = The planned end of the translocation
 - Path = An intermediary stop that might be mentioned in the Translocation activity
 
+Examples:
+- "afgesonden" *evokes Translocation*
+- "cruijssen" *isOfType Translocation*
+
 #### Leaving
 
 The subclass of [Translocation](https://github.com/globalise-huygens/nlp-event-detection/wiki#Translocation) where someone or something leaves a location.
@@ -100,6 +104,9 @@ Satellites:
 - Source = From where is Patient being transported
 - Target = What is the planned endpoint of the transportation
 - Path = An intermediary stop that might be mentioned in the Translocation activity
+
+Examples:
+- "affgelaedene" *evokes Transportation*
 
 ## HavingInPossession
 
