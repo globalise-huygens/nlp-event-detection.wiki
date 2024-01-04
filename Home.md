@@ -39,7 +39,7 @@ Satellites:
 - Path = An intermediary stop that might be mentioned in the Translocation activity
 
 Examples:
-- "afgesonden" *evokes Translocation*
+- "affgesonden" *evokes Translocation*
 - "cruijssen" *isOfType Translocation*
 
 #### Leaving
