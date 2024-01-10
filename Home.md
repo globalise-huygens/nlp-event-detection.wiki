@@ -70,7 +70,7 @@ Arguments:
 Satellites:
 
 - Source = Where the leaving is taking place
-- Target = Where the Agent is planning to go
+- Target = Where the Agent is arriving
 
 #### Voyage
 
