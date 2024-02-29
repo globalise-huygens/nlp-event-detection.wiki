@@ -222,7 +222,7 @@ Arguments:
 
 #### AlteringARelationship
 
-The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where the status or nature of a relationship is altered.
+The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange) where the status or nature of a relationship is altered. This class assumes an existing relationship both before and after the event of altering. 
 
 Arguments:
 
