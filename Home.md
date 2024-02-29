@@ -666,7 +666,7 @@ Arguments:
 #### RelationshipChange
 
 A subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange).
-
+Different from [AlteringARelationship](https://github.com/globalise-huygens/nlp-event-detection/wiki#AlteringARelationship), the change can include the beginning or the end of a relationship. 
 
 Arguments:
 
