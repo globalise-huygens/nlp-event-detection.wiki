@@ -226,7 +226,8 @@ The subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-ev
 
 Arguments:
 
-- AgentPatient = The person(s) or organization(s) altering a relationship
+(- Agent = An outside party altering a relationship of two other entities, in which case the two entities in the relationship that is being altered are the patients)
+- AgentPatient = The person(s) or organization(s) who are in an existing relationship and who alter the relationship
 
 ## BeingLeader
 
@@ -665,6 +666,7 @@ Arguments:
 #### RelationshipChange
 
 A subclass of [SocialStatusChange](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialStatusChange).
+
 
 Arguments:
 
