@@ -638,7 +638,7 @@ Arguments:
 
 #### ViolentContest
 
-The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where two parties interact in a hostile manner.
+The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where two parties interact in a hostile manner using violence.
 
 Arguments:
 
