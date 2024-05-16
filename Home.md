@@ -6,7 +6,7 @@ This Wiki page contains information on CEO/GLOBALISE events for annotators.
 
 This document is structured as follows: static events are headers and the dynamic events that influence them are listed underneath. Each event is defined alongside its arguments.
 
-This is version 2 of the event wiki. See version 1 here: [Wiki Version 1](https://pad.nixnet.services/s/-hPRT1JZp#)
+This is version 3 of the event wiki. See version 2 here: [Wiki Version 2](https://pad.nixnet.services/1drIdKhVQPmh_-LJzyWdAQ) and version 1 here: [Wiki Version 1](https://pad.nixnet.services/s/-hPRT1JZp#)
 
 **NB: 'Satellites' are event arguments that are not _participants_ of an event and are not necessary for the semantics of an event, but contain relevant information. An example is the _location_ of a 'StartingAWar' event.**
 
@@ -531,7 +531,7 @@ Arguments:
 
 ## BeingDamaged
 
-Property where some entity is in a damaged state
+Static event where some entity is in a damaged state
 
 Arguments:
 
@@ -555,6 +555,14 @@ Arguments:
 - Agent = The object or event that is causing damage
 - Patient = The object or organization that is being damaged
 
+#### Punishing
+
+The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where a person or group of people gets punished, which could be in the form of a physical attack, official sentencing in some type of court or any other punishment inflicted by some authority on an individual or set of individuals.
+
+Arguments
+
+- Agent = The authority/ person sentencing or inflicting the punishment
+- Patient = The individual or set of individuals being punished
 
 ## HavingInternalState+
 
@@ -578,15 +586,13 @@ Patient = The person or object that is having internal state -
 
 #### [Damaging](https://github.com/globalise-huygens/nlp-event-detection/wiki#Damaging)
 
-#### [IntentionalDamaging](https://github.com/globalise-huygens/nlp-event-detection/wiki#IntentionalDamaging)
-
 #### [FallingIll](https://github.com/globalise-huygens/nlp-event-detection/wiki#FallingIll)
 
 ## Dynamic events that do not automatically implicate a change of state
 
 ### Mismanagement
 
-Dynamic event (...)
+Dynamic event that indicates that a region is being mismanaged. 
 
 Arguments:
 
@@ -595,7 +601,15 @@ Arguments:
 
 ### SocialInteraction
 
-Dynamic event where people interact.
+Dynamic event where people interact. This is a high-level umbrella event, which means it is generally too broad to annotate with. When you want to annotate events that indicate a communicative interaction of some sort, use [Communication](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction).
+
+Arguments:
+
+- AgentPatient = The person(s) entering in and undergoing some type of social interaction
+
+### Communication
+
+Dynamic event that indicates a communicative interaction between two people, organisations or groups of people. Examples of communication events are giving orders, replying to letters, confessions, conversations.
 
 Arguments:
 
@@ -612,12 +626,14 @@ Arguments:
 
 #### ForceToAct
 
-The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where a person or organization forces a second party to act in some way.
+The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where a person or organization forces a second party to act in some way, do or not do something. Giving orders through written communication does not fall under ForceToAct. Forcing to act goes beyond having a duty to do something: there is a known or implied consequence involved. 
 
 Arguments:
 
 - Agent = The person(s) or organization(s) forcing a person, group of persons or organization
-- Patient = The person, group of persons or organization being forced
+- Instrument = The person, group of persons or organization being forced
+- Patient = The thing/act that is being forced to do
+
 
 #### Encounter
 
