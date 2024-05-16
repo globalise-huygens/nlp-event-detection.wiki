@@ -135,6 +135,7 @@ Arguments:
 
 - Agent = The person or organization that gets something
 - Patient = The thing that the person or organization is getting
+- Instrument = From whom 
 
 #### LosingPossession
 
