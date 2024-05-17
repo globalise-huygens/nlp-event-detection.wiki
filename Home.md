@@ -614,7 +614,9 @@ Dynamic event that indicates a communicative interaction between two people, org
 
 Arguments:
 
-- AgentPatient = The person(s) entering in and undergoing some type of social interaction
+- Agent = The entity/ies sending a message
+- Patient = The entity/ies receiving a message
+- Patient = The message that is being communicated
 
 #### Request
 
