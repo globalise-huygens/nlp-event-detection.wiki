@@ -633,7 +633,8 @@ The subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-eve
 Arguments:
 
 - Agent = The person(s) or organization(s) requesting someting
-- Patient = The person or organization being requested someting
+- Instrument = The person or organization being requested someting
+- Patient = The thing being requested
 
 #### ForceToAct
 
