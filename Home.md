@@ -591,6 +591,14 @@ Patient = The person or object that is having internal state -
 
 ## Dynamic events that do not automatically implicate a change of state
 
+### Production
+Dynamic event that indicates the production of a commodity
+
+Arguments:
+- Agent: The authority / group of people / individual producing something
+- Patient: The commodity being produced
+- Instrument: Instrument used to produce 
+
 ### Mismanagement
 
 Dynamic event that indicates that a region is being mismanaged. 
