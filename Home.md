@@ -555,6 +555,7 @@ Arguments:
 
 - Agent = The object or event that is causing damage
 - Patient = The object or organization that is being damaged
+- Instrument = The instrument used to damage the Patient
 
 #### Punishing
 
