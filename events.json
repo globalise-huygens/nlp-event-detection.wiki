@@ -1,6 +1,6 @@
 {
-    "name": "GLOBALISE Annotation 2023 - Events",
-    "description": "2023-07-21",
+    "name": "GLOBALISE Annotation 2024 - Events",
+    "description": "2024-05-31",
     "language": "en",
     "tags": [
         {
@@ -78,6 +78,10 @@
         {
             "tag_name": "Collaboration",
             "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Collaboration"
+        },
+        {
+            "tag_name": "Communication",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Communication"
         },
         {
             "tag_name": "Damaging",
@@ -176,10 +180,6 @@
             "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Increasing"
         },
         {
-            "tag_name": "IntentionalDamaging",
-            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#IntentionalDamaging"
-        },
-        {
             "tag_name": "InternalChange",
             "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#InternalChange"
         },
@@ -222,6 +222,14 @@
         {
             "tag_name": "PoliticalRevolution",
             "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#PoliticalRevolution"
+        },
+        {
+            "tag_name": "Production",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Production"
+        },
+        {
+            "tag_name": "Punishing",
+            "tag_description": "https://github.com/globalise-huygens/nlp-event-detection/wiki#Punishing"
         },
         {
             "tag_name": "QuantityChange",
