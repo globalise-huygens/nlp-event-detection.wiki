@@ -566,7 +566,7 @@ Arguments
 - Agent = The authority/ person sentencing or inflicting the punishment
 - Patient = The individual or set of individuals being punished
 
-## HavingInternalState+
+## HavingInternalStatePlus
 
 Static event where someone or something (which can also be something intangible) is in a better state relatively to an earlier moment.
 
@@ -578,7 +578,7 @@ Patient = The person or object that is having internal state +
 
 #### [Healing](https://github.com/globalise-huygens/nlp-event-detection/wiki#Healing)
 
-## HavingInternalState-
+## HavingInternalStateMin
 
 Static event where someone or something (which can also be something intangible) is in a worse state relatively to an earlier moment
 
