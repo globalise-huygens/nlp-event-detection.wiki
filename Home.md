@@ -759,3 +759,36 @@ patient = The person / organization / entity that has a debt
 DynamicEvent where two parties are explicitly at peace.
 
 patient = The person(s) / organization(s) that are at peace
+
+## Referral types (how a mention is related to an event class)
+
+### isOfType
+
+Where a mention directly refers to an instance of an event class without an extra interpretation step
+
+### evokes
+
+Where a mention indirectly refers to an instance of an event class, for example when an argument of an event in itself also evokes an event ('thief') or when an extra interpretation step is needed to infer the relationship between mention and event class ('afvaardigen' implies leaving)
+
+## EventArgument
+
+### Agent
+
+### Patient
+
+### AgentPatient
+
+### Instrument
+
+### Cargo
+
+### Time
+
+### Location
+
+### Source
+
+### Target
+
+### Path
+
