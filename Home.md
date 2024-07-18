@@ -624,7 +624,7 @@ Dynamic event that indicates a communicative interaction between two people, org
 Arguments:
 
 - Agent = The entity/ies sending a message
-- Patient = The entity/ies receiving a message
+- Beneficiary = The entity/ies receiving a message
 - Patient = The message that is being communicated
 
 #### Request
