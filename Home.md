@@ -115,7 +115,7 @@ Property where someone holds on to someone or something for a period of time.
 Arguments:
 
 - Agent = The person or organization that has something or someone in possession
-- Patient = The person or object that is in possession of Agent
+- Patient = The person or object that the Agent has in their possession
 
 #### ChangeOfPossession
 
