@@ -498,7 +498,7 @@ Arguments:
 
 #### Sinking
 
-The subclass of [DynamicEvent] where a ship sinks
+DynamicEvent where a ship stops floating and submerges below the water surface.
 
 Arguments:
 
