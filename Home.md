@@ -341,7 +341,7 @@ Arguments:
 
 #### Riot
 
-The subclass of [Unrest](https://github.com/globalise-huygens/nlp-event-detection/wiki#ViolentContest) where some group of people engage in a violent disturbance of the public order.
+The subclass of [Uprising](https://github.com/globalise-huygens/nlp-event-detection/wiki#ViolentContest) where some group of people engage in a violent disturbance of the public order.
 
 Arguments:
 
