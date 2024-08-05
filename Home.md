@@ -764,11 +764,11 @@ patient = The person(s) / organization(s) that are at peace
 
 ### isOfType
 
-Where a mention directly refers to an instance of an event class without an extra interpretation step
+ObjectProperty: Where a mention directly refers to an instance of an event class without an extra interpretation step
 
 ### evokes
 
-Where a mention indirectly refers to an instance of an event class, for example when an argument of an event in itself also evokes an event ('thief') or when an extra interpretation step is needed to infer the relationship between mention and event class ('afvaardigen' implies leaving)
+ObjectProperty: Where a mention indirectly refers to an instance of an event class, for example when an argument of an event in itself also evokes an event ('thief') or when an extra interpretation step is needed to infer the relationship between mention and event class ('afvaardigen' implies leaving)
 
 ## EventArgument
 
