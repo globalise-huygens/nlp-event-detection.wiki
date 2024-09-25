@@ -495,6 +495,7 @@ Arguments:
 
 - Agent = The person, organization, object or event that is causing something to be destroyed
 - Patient = The object that is being destroyed
+- Instrument = The object used by the agent to destroy the patient
 
 #### Sinking
 
