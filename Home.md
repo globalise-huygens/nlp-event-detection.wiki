@@ -554,9 +554,9 @@ The subclass of [ScalarChange](https://github.com/globalise-huygens/nlp-event-de
 
 Arguments:
 
-- Agent = The object or event that is causing damage
+- Agent = The group of people, person, object or event that is causing damage
 - Patient = The object or organization that is being damaged
-- Instrument = The instrument used to damage the Patient
+- Instrument = The instrument used to damage the Patient (if the agent is a sentient being)
 
 #### Punishing
 
