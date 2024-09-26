@@ -504,6 +504,7 @@ DynamicEvent where a ship stops floating and submerges below the water surface.
 Arguments:
 
 - Patient = What is sinking (ship)
+- Agent = What is directly causing the ship to sink
 
 ## HavingAMedicalCondition
 
