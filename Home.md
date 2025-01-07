@@ -9,9 +9,6 @@ This is version 3 of the event wiki. See version 2 here: [Wiki Version 2](https:
 > [!NOTE]
 > 'Satellites' are event arguments that are not _participants_ of an event and are not necessary for the semantics of an event, but contain relevant information. An example is the _location_ of a 'StartingAWar' event. Satellites will not be listed in this wiki except for some events related to _Translocation_ but should always be annotated when possible.
 
-This overview is managed in a Wiki in a GitHub repository. When [cloning this wiki](https://github.com/globalise-huygens/nlp-event-detection.wiki.git), the `get_tagset.py` script (included in the wiki repo) can be used to generate two tagset JSON files that can be used in the annotation tool.
-
-
 ## BeingAtAPlace
 
 Static Event where some entity is at a location.
@@ -792,4 +789,3 @@ ObjectProperty: Where a mention indirectly refers to an instance of an event cla
 ### Target
 
 ### Path
-
