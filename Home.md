@@ -1,8 +1,6 @@
-Welcome to the nlp-event-detection wiki! This is the place where the most recent information for annotators is stored
-
 # GLOBALISE event classes and arguments
 
-This Wiki page contains information on CEO/GLOBALISE events for annotators.
+This page contains information on CEO/GLOBALISE events for annotators and stores the most recent information for annotators.
 
 This document is structured as follows: static events are headers and the dynamic events that influence them are listed underneath. Each event is defined alongside its arguments.
 
@@ -10,7 +8,7 @@ This is version 3 of the event wiki. See version 2 here: [Wiki Version 2](https:
 
 **NB: 'Satellites' are event arguments that are not _participants_ of an event and are not necessary for the semantics of an event, but contain relevant information. An example is the _location_ of a 'StartingAWar' event. Satellites will not be listed in this wiki except for some events related to _Translocation_ but should always be annotated when possible.** 
 
-When [cloning this wiki](https://github.com/globalise-huygens/nlp-event-detection.wiki.git), the `get_tagset.py` script (included in the wiki repo) can be used to generate two tagset JSON files that can be used in the annotation tool.
+This overview is managed in a Wiki in a GitHub repository. When [cloning this wiki](https://github.com/globalise-huygens/nlp-event-detection.wiki.git), the `get_tagset.py` script (included in the wiki repo) can be used to generate two tagset JSON files that can be used in the annotation tool.
 
 
 ## BeingAtAPlace
