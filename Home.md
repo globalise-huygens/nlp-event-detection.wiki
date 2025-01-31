@@ -776,6 +776,8 @@ ObjectProperty: Where a mention indirectly refers to an instance of an event cla
 
 ### AgentPatient
 
+### Beneficiary
+
 ### Instrument
 
 ### Cargo
