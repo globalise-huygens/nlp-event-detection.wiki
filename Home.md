@@ -392,7 +392,7 @@ The subclass of [StartingConflict](https://github.com/globalise-huygens/nlp-even
 
 Arguments:
 
-- AgentPatient = The group(s) of people or organization(s) participating in the war
+- AgentPatient = The group(s) of people or organization(s) starting the war
 
 #### EndingAWar
 
