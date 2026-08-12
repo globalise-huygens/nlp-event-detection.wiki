@@ -324,7 +324,7 @@ Arguments:
 
 ## Unrest
 
-The subclass of [StaticEvent](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) where there is unrest within an organization or polity.
+[StaticEvent](https://github.com/globalise-huygens/nlp-event-detection/wiki#StaticEvent) where there is unrest within an organization or polity.
 
 #### Uprising
 
