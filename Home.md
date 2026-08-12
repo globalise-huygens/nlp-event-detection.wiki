@@ -609,7 +609,7 @@ Arguments:
 
 ### SocialInteraction
 
-Dynamic event where people interact. This is a high-level umbrella event, which means it is generally too broad to annotate with. When you want to annotate events that indicate a communicative interaction of some sort, use [Communication](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction).
+Dynamic event where people interact. This is a high-level umbrella event, which means it is generally too broad to annotate with. When you want to annotate events that indicate a communicative interaction of some sort, use [Communication](https://github.com/globalise-huygens/nlp-event-detection/wiki#Communication).
 
 Arguments:
 
@@ -617,7 +617,7 @@ Arguments:
 
 ### Communication
 
-Dynamic event that indicates a communicative interaction between two people, organisations or groups of people. Examples of communication events are giving orders, replying to letters, confessions, conversations.
+Subclass of [SocialInteraction](https://github.com/globalise-huygens/nlp-event-detection/wiki#SocialInteraction) that indicates a communicative interaction between two people, organisations or groups of people. Examples of communication events are giving orders, replying to letters, confessions, conversations.
 
 Arguments:
 
