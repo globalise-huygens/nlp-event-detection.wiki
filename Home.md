@@ -163,7 +163,7 @@ Arguments:
 
 #### FinancialTransaction
 
-The subclass of [ChangeOfPossession](https://github.com/globalise-huygens/nlp-event-detection/wiki#Trade) where a monetary value changes ownership.
+The subclass of [ChangeOfPossession](https://github.com/globalise-huygens/nlp-event-detection/wiki#ChangeOfPossession) where a monetary value changes ownership.
 
 Arguments:
 
